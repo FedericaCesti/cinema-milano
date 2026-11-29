@@ -1,19 +1,13 @@
 window.DATA = {
- "updated": "28/11/2026 23:28",
- "updatedLong": "sabato 28 novembre 2026",
- "today": "2026-11-28",
+ "updated": "29/11/2026 17:10",
+ "updatedLong": "domenica 29 novembre 2026",
+ "today": "2026-11-29",
  "days": [
-  {
-   "key": "2026-11-28",
-   "short": "Sab 28",
-   "long": "sabato 28 novembre 2026",
-   "today": true
-  },
   {
    "key": "2026-11-29",
    "short": "Dom 29",
    "long": "domenica 29 novembre 2026",
-   "today": false
+   "today": true
   },
   {
    "key": "2026-11-30",
@@ -43,6 +37,12 @@ window.DATA = {
    "key": "2026-12-04",
    "short": "Ven 4",
    "long": "venerdì 4 dicembre 2026",
+   "today": false
+  },
+  {
+   "key": "2026-12-05",
+   "short": "Sab 5",
+   "long": "sabato 5 dicembre 2026",
    "today": false
   }
  ],
@@ -544,16 +544,6 @@ window.DATA = {
        "shows": {
         "2026-11-29": [
          {
-          "t": "10:00",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/868204#sala"
-         },
-         {
-          "t": "15:20",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/868206#sala"
-         },
-         {
           "t": "21:30",
           "hall": "Rubino",
           "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/868205#sala"
@@ -588,131 +578,6 @@ window.DATA = {
           "t": "16:10",
           "hall": "President",
           "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/868818#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "id": "minotaur-nel-labirinto-del-potere",
-     "title": "Minotaur nel labirinto del potere",
-     "orig": "minotaure",
-     "dir": "Andrey Zvyagintsev",
-     "cast": "Anatoliy Beliy, Juris Zagars, Varvara Shmykova",
-     "meta": "Francia · 2026 · 141′ · Crime, Dramma, Thriller",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/minotaur-nel-labirinto-del-potere-minotaure",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/122973/da262f67-ec2e-40a4-b804-fe5cee8f742d.jpg",
-     "plot": "Russia, 2022. quando gleb, un direttore aziendale di successo, si trova assediato da crescenti pressioni aziendali e da un mondo sempre più instabile, il crollo della…",
-     "age": "6+",
-     "slots": [
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano (doppiato)"
-       },
-       "shows": {
-        "2026-11-29": [
-         {
-          "t": "10:30",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/minotaur-nel-labirinto-del-potere-minotaure-_2026-a976d914-d406-4359-a62e-fe0d5a7fdb69/867737#sala"
-         }
-        ],
-        "2026-11-30": [
-         {
-          "t": "10:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/minotaur-nel-labirinto-del-potere-minotaure-_2026/868911#sala"
-         },
-         {
-          "t": "12:20",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/minotaur-nel-labirinto-del-potere-minotaure-_2026/868910#sala"
-         }
-        ],
-        "2026-12-01": [
-         {
-          "t": "10:00",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/minotaur-nel-labirinto-del-potere-minotaure-_2026-286c9f82-5f36-433b-a591-5585ee1cb402/868926#sala"
-         },
-         {
-          "t": "15:30",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/minotaur-nel-labirinto-del-potere-minotaure-_2026-286c9f82-5f36-433b-a591-5585ee1cb402/868927#sala"
-         },
-         {
-          "t": "18:15",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/minotaur-nel-labirinto-del-potere-minotaure-_2026-286c9f82-5f36-433b-a591-5585ee1cb402/868928#sala"
-         },
-         {
-          "t": "21:00",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/minotaur-nel-labirinto-del-potere-minotaure-_2026-286c9f82-5f36-433b-a591-5585ee1cb402/868929#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "id": "la-musica-dei-cattivi",
-     "title": "La musica dei cattivi",
-     "orig": null,
-     "dir": "Carlo Fiore",
-     "cast": null,
-     "meta": "Italia · 2026 · 90′ · Dramma",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/milano",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/124887/551ae5d0-b513-4479-aaa7-f8d96bf592b4.jpg",
-     "plot": null,
-     "age": "n/p",
-     "slots": [
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano"
-       },
-       "shows": {
-        "2026-11-29": [
-         {
-          "t": "11:00",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-musica-dei-cattivi_2026/865569#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "id": "oasis",
-     "title": "Oasis",
-     "orig": null,
-     "dir": "Lee Chang Dong",
-     "cast": "Moon So Ri, Ahn Nae Sang, Park Myung Shin",
-     "meta": "Corea del Sud · 2026 · 132′ · Dramma, Romance",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/v-o-sott-ita-oasis",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/123633/87892437-5813-468e-ad31-0ceb86325766.jpg",
-     "plot": "Jong-du è appena uscito di prigione, dopo aver scontato una condanna per omicidio colposo; il giovane incontra casualmente gong-ju, figlia disabile dell'uomo di cui…",
-     "age": "n/p",
-     "slots": [
-      {
-       "lang": {
-        "cat": "vo",
-        "audio": "V.O. coreano",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2026-11-29": [
-         {
-          "t": "10:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-oasis-_2026/849132#sala"
          }
         ]
        }
@@ -758,36 +623,6 @@ window.DATA = {
      ]
     },
     {
-     "id": "l-estranea",
-     "title": "L'estranea",
-     "orig": null,
-     "dir": "Paolo Strippoli",
-     "cast": "Jasmine Trinca, Romana Maggiora Vergano, Adriano Giannini",
-     "meta": "Italia · 2026 · 115′ · Dramma, Thriller",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/lestranea",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/117399/db6c6ccd-d8ac-4e1b-b6e4-2aedba17dc41.jpg",
-     "plot": "La trama ruota attorno a una donna che si presenta all’improvviso a casa di sua figlia per raccontarle la verità sulla loro famiglia, segnata da un patto stretto molti…",
-     "age": "10+",
-     "slots": [
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano"
-       },
-       "shows": {
-        "2026-11-29": [
-         {
-          "t": "12:45",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/l-estranea_2026-7a1d5e14-ab72-4f5d-8f59-e81eaeeb2018/868233#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
      "id": "il-canto-della-foresta",
      "title": "Il canto della foresta",
      "orig": "le chant des forets",
@@ -807,11 +642,6 @@ window.DATA = {
        },
        "shows": {
         "2026-11-29": [
-         {
-          "t": "14:40",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-canto-della-foresta-le-chant-des-forets-_2025-07ccf0f6-5894-4101-8f39-b4fc7340a313/868237#sala"
-         },
          {
           "t": "18:00",
           "hall": "Nobel",
@@ -854,11 +684,6 @@ window.DATA = {
        },
        "shows": {
         "2026-11-29": [
-         {
-          "t": "13:15",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/mustang_2026-37c257f2-75be-4e5a-9e97-fee4f4ec24ce/868768#sala"
-         },
          {
           "t": "17:15",
           "hall": "Obraz",
@@ -936,7 +761,7 @@ window.DATA = {
      "url": "https://www.spaziocinema.info/film/e-andata-cosi",
      "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/133104/0eedd859-037e-4c3c-b520-1837b46f1575.jpg",
      "plot": "Cecilia (valentina lodovini), determinata e appassionata, due figli a carico e tre relazioni fallite alle spalle. per fronteggiare un’improvvisa situazione di crisi…",
-     "age": "n/p",
+     "age": "+10",
      "slots": [
       {
        "lang": {
@@ -945,16 +770,6 @@ window.DATA = {
        },
        "shows": {
         "2026-11-29": [
-         {
-          "t": "14:40",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/e-andata-cosi-_2026-cad44b00-81fc-403a-9fc9-8e62d5339877/868183#sala"
-         },
-         {
-          "t": "17:00",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/e-andata-cosi-_2026-cad44b00-81fc-403a-9fc9-8e62d5339877/868184#sala"
-         },
          {
           "t": "19:20",
           "hall": "Abanella",
@@ -1067,21 +882,6 @@ window.DATA = {
        "shows": {
         "2026-11-29": [
          {
-          "t": "13:00",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/868769#sala"
-         },
-         {
-          "t": "15:00",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/868197#sala"
-         },
-         {
-          "t": "17:00",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/868198#sala"
-         },
-         {
           "t": "19:30",
           "hall": "President",
           "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/868199#sala"
@@ -1158,66 +958,6 @@ window.DATA = {
      ]
     },
     {
-     "id": "fatherland",
-     "title": "Fatherland",
-     "orig": null,
-     "dir": "Paweł Pawlikowski",
-     "cast": "Sandra Hüller, Hanns Zischler, August Diehl",
-     "meta": "Polonia · 2026 · 82′ · Dramma, Storia",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/fatherland-1",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/119607/5961e593-ccc7-4aa4-b946-bb7eb51a8c67.jpg",
-     "plot": "Thomas mann torna in germania con la figlia erika dopo l'autoesilio negli stati uniti e l'attraversa per un ciclo di conferenze su goethe passando dalla germania ovest…",
-     "age": "T",
-     "slots": [
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano (doppiato)"
-       },
-       "shows": {
-        "2026-11-29": [
-         {
-          "t": "13:00",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/fatherland_2026-8d1b510a-12f8-4527-b949-dc6a97836d5d/868201#sala"
-         }
-        ],
-        "2026-12-01": [
-         {
-          "t": "15:00",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/fatherland_2026-8d1b510a-12f8-4527-b949-dc6a97836d5d/868891#sala"
-         }
-        ],
-        "2026-12-02": [
-         {
-          "t": "14:30",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/fatherland_2026-8d1b510a-12f8-4527-b949-dc6a97836d5d/870516#sala"
-         }
-        ]
-       }
-      },
-      {
-       "lang": {
-        "cat": "vo",
-        "audio": "V.O. tedesco",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2026-12-02": [
-         {
-          "t": "13:15",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/fatherland-v-o-_2026/870517#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
      "id": "il-rumore-delle-cose-nuove",
      "title": "Il rumore delle cose nuove",
      "orig": null,
@@ -1237,11 +977,6 @@ window.DATA = {
        },
        "shows": {
         "2026-11-29": [
-         {
-          "t": "15:00",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-rumore-delle-cose-nuove_2026-f24fda47-4556-4769-a4ea-ead3a4acafa6/868230#sala"
-         },
          {
           "t": "19:25",
           "hall": "Obraz",
@@ -1288,17 +1023,41 @@ window.DATA = {
      "slots": [
       {
        "lang": {
+        "cat": "ita",
+        "audio": "In italiano (doppiato)"
+       },
+       "shows": {
+        "2026-11-29": [
+         {
+          "t": "19:10",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/l-essere-amato-el-ser-querido-_2026-15492c65-2ff2-4ee0-9aa0-0068d59d7b60/868246#sala"
+         }
+        ],
+        "2026-12-01": [
+         {
+          "t": "10:00",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/l-essere-amato-el-ser-querido-_2026-15492c65-2ff2-4ee0-9aa0-0068d59d7b60/868862#sala"
+         }
+        ],
+        "2026-12-02": [
+         {
+          "t": "19:10",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/l-essere-amato-el-ser-querido-_2026-15492c65-2ff2-4ee0-9aa0-0068d59d7b60/868863#sala"
+         }
+        ]
+       }
+      },
+      {
+       "lang": {
         "cat": "vo",
         "audio": "V.O. spagnolo",
         "sub": "sott. ITA"
        },
        "shows": {
         "2026-11-29": [
-         {
-          "t": "16:35",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/l-essere-amato-el-ser-querido-_2026-2f9e213a-46e5-4ee6-ace4-ee499e0ac953/868243#sala"
-         },
          {
           "t": "21:45",
           "hall": "Abadan",
@@ -1342,66 +1101,6 @@ window.DATA = {
          }
         ]
        }
-      },
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano (doppiato)"
-       },
-       "shows": {
-        "2026-11-29": [
-         {
-          "t": "19:10",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/l-essere-amato-el-ser-querido-_2026-15492c65-2ff2-4ee0-9aa0-0068d59d7b60/868246#sala"
-         }
-        ],
-        "2026-12-01": [
-         {
-          "t": "10:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/l-essere-amato-el-ser-querido-_2026-15492c65-2ff2-4ee0-9aa0-0068d59d7b60/868862#sala"
-         }
-        ],
-        "2026-12-02": [
-         {
-          "t": "19:10",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/l-essere-amato-el-ser-querido-_2026-15492c65-2ff2-4ee0-9aa0-0068d59d7b60/868863#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "id": "werner-herzog-radical-dreamer",
-     "title": "Werner Herzog - Radical Dreamer",
-     "orig": null,
-     "dir": "Thomas Von Steinaecker",
-     "cast": "Werner Herzog, Nicole Kidman, Carl Weathers",
-     "meta": "Germania · 2023 · 102′ · Documentario",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/v-o-sott-ita-werner-herzog-radical-dreamer",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/130299/2ec21d22-366d-4939-8cd3-1d20568672cc.jpg",
-     "plot": "Un film che svela l'uomo dietro il mito per celebrarne la vita e l'opera in occasione degli ottant'anni appena compiuti.",
-     "age": "n/p",
-     "slots": [
-      {
-       "lang": {
-        "cat": "eng",
-        "audio": "V.O. inglese",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2026-11-29": [
-         {
-          "t": "10:30",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/werner-herzog-radical-dreamer_2023/865599#sala"
-         }
-        ]
-       }
       }
      ]
     },
@@ -1426,11 +1125,6 @@ window.DATA = {
        },
        "shows": {
         "2026-11-29": [
-         {
-          "t": "12:30",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-look-back_2026/868770#sala"
-         },
          {
           "t": "17:15",
           "hall": "De amicis",
@@ -1471,13 +1165,6 @@ window.DATA = {
         "audio": "In italiano (doppiato)"
        },
        "shows": {
-        "2026-11-29": [
-         {
-          "t": "15:00",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/look-back-_2026-04750a07-ae3d-420e-804c-d2f042c34d0f/868226#sala"
-         }
-        ],
         "2026-12-02": [
          {
           "t": "12:30",
@@ -1516,11 +1203,6 @@ window.DATA = {
        "shows": {
         "2026-11-29": [
          {
-          "t": "10:01",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/you-can-see-everything_2026/861907#sala"
-         },
-         {
           "t": "21:15",
           "hall": "Excelsior",
           "link": "https://anteo.spaziocinema.18tickets.it/film/you-can-see-everything_2026/869757#sala"
@@ -1551,16 +1233,6 @@ window.DATA = {
        },
        "shows": {
         "2026-11-29": [
-         {
-          "t": "12:15",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-wild-horse-nine_2026-404dad21-a6e6-4504-8b17-3c520efd67c3/868089#sala"
-         },
-         {
-          "t": "16:45",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-wild-horse-nine_2026-404dad21-a6e6-4504-8b17-3c520efd67c3/868090#sala"
-         },
          {
           "t": "21:16",
           "hall": "Astra",
@@ -1622,21 +1294,6 @@ window.DATA = {
        },
        "shows": {
         "2026-11-29": [
-         {
-          "t": "10:00",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/wild-horse-nine_2026-9a4c11f3-5920-4421-9817-dd68613d6ff0/868096#sala"
-         },
-         {
-          "t": "13:00",
-          "hall": "Nobel",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/wild-horse-nine_2026-1bfd9fed-dc88-4c19-8ca6-db71d2f0c0ec/867733#sala"
-         },
-         {
-          "t": "14:30",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/wild-horse-nine_2026-9a4c11f3-5920-4421-9817-dd68613d6ff0/868097#sala"
-         },
          {
           "t": "19:00",
           "hall": "Excelsior",
@@ -1709,11 +1366,6 @@ window.DATA = {
        "shows": {
         "2026-11-29": [
          {
-          "t": "15:00",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dio-ride_2026-f5f36df9-2d88-4e4d-b567-0c804098d93e/868189#sala"
-         },
-         {
           "t": "19:15",
           "hall": "De amicis",
           "link": "https://anteo.spaziocinema.18tickets.it/film/dio-ride_2026-f5f36df9-2d88-4e4d-b567-0c804098d93e/868190#sala"
@@ -1780,11 +1432,6 @@ window.DATA = {
        "shows": {
         "2026-11-29": [
          {
-          "t": "16:50",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/storie-parallele-histoires-paralleles-v-o-_2026-a8b775ee-dfd4-4a28-aa35-2447ca978d2f/868110#sala"
-         },
-         {
           "t": "21:40",
           "hall": "Obraz",
           "link": "https://anteo.spaziocinema.18tickets.it/film/storie-parallele-histoires-paralleles-v-o-_2026-a8b775ee-dfd4-4a28-aa35-2447ca978d2f/868111#sala"
@@ -1846,11 +1493,6 @@ window.DATA = {
        },
        "shows": {
         "2026-11-29": [
-         {
-          "t": "14:10",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/storie-parallele-histoires-paralleles-v-o-_2026/868178#sala"
-         },
          {
           "t": "18:50",
           "hall": "Rubino",
@@ -1954,11 +1596,6 @@ window.DATA = {
        "shows": {
         "2026-11-29": [
          {
-          "t": "12:45",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/se-domani-non-torno_2026-7b237ae5-32c0-4df9-aabe-1fb2641f423c/868217#sala"
-         },
-         {
           "t": "17:10",
           "hall": "Astoria",
           "link": "https://anteo.spaziocinema.18tickets.it/film/se-domani-non-torno_2026-7b237ae5-32c0-4df9-aabe-1fb2641f423c/868216#sala"
@@ -2014,6 +1651,63 @@ window.DATA = {
           "t": "21:30",
           "hall": "Excelsior",
           "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-the-blood-countess_2026/865071#sala"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "minotaur-nel-labirinto-del-potere",
+     "title": "Minotaur nel labirinto del potere",
+     "orig": "minotaure",
+     "dir": "Andrey Zvyagintsev",
+     "cast": "Anatoliy Beliy, Juris Zagars, Varvara Shmykova",
+     "meta": "Francia · 2026 · 141′ · Crime, Dramma, Thriller",
+     "genre": null,
+     "url": "https://www.spaziocinema.info/film/minotaur-nel-labirinto-del-potere-minotaure",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/122973/da262f67-ec2e-40a4-b804-fe5cee8f742d.jpg",
+     "plot": "Russia, 2022. quando gleb, un direttore aziendale di successo, si trova assediato da crescenti pressioni aziendali e da un mondo sempre più instabile, il crollo della…",
+     "age": "6+",
+     "slots": [
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano (doppiato)"
+       },
+       "shows": {
+        "2026-11-30": [
+         {
+          "t": "10:00",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/minotaur-nel-labirinto-del-potere-minotaure-_2026/868911#sala"
+         },
+         {
+          "t": "12:20",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/minotaur-nel-labirinto-del-potere-minotaure-_2026/868910#sala"
+         }
+        ],
+        "2026-12-01": [
+         {
+          "t": "10:00",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/minotaur-nel-labirinto-del-potere-minotaure-_2026-286c9f82-5f36-433b-a591-5585ee1cb402/868926#sala"
+         },
+         {
+          "t": "15:30",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/minotaur-nel-labirinto-del-potere-minotaure-_2026-286c9f82-5f36-433b-a591-5585ee1cb402/868927#sala"
+         },
+         {
+          "t": "18:15",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/minotaur-nel-labirinto-del-potere-minotaure-_2026-286c9f82-5f36-433b-a591-5585ee1cb402/868928#sala"
+         },
+         {
+          "t": "21:00",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/minotaur-nel-labirinto-del-potere-minotaure-_2026-286c9f82-5f36-433b-a591-5585ee1cb402/868929#sala"
          }
         ]
        }
@@ -2130,6 +1824,59 @@ window.DATA = {
           "t": "19:30",
           "hall": "Excelsior",
           "link": "https://anteo.spaziocinema.18tickets.it/film/ventesimo-secolo-wentieth-century-_1934-4bf9541a-d91c-4744-84c7-65fc65a39563/868930#sala"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "fatherland",
+     "title": "Fatherland",
+     "orig": null,
+     "dir": "Paweł Pawlikowski",
+     "cast": "Sandra Hüller, Hanns Zischler, August Diehl",
+     "meta": "Polonia · 2026 · 82′ · Dramma, Storia",
+     "genre": null,
+     "url": "https://www.spaziocinema.info/film/fatherland-1",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/119607/5961e593-ccc7-4aa4-b946-bb7eb51a8c67.jpg",
+     "plot": "Thomas mann torna in germania con la figlia erika dopo l'autoesilio negli stati uniti e l'attraversa per un ciclo di conferenze su goethe passando dalla germania ovest…",
+     "age": "T",
+     "slots": [
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano (doppiato)"
+       },
+       "shows": {
+        "2026-12-01": [
+         {
+          "t": "15:00",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/fatherland_2026-8d1b510a-12f8-4527-b949-dc6a97836d5d/868891#sala"
+         }
+        ],
+        "2026-12-02": [
+         {
+          "t": "14:30",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/fatherland_2026-8d1b510a-12f8-4527-b949-dc6a97836d5d/870516#sala"
+         }
+        ]
+       }
+      },
+      {
+       "lang": {
+        "cat": "vo",
+        "audio": "V.O. tedesco",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2026-12-02": [
+         {
+          "t": "13:15",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/fatherland-v-o-_2026/870517#sala"
          }
         ]
        }
@@ -2450,7 +2197,6 @@ window.DATA = {
     {
      "h": "Eventi speciali Anteo Palazzo",
      "items": [
-      "<span class=\"when\">Sabato 28 novembre, ore 10.30, Anteo Palazzo del Cinema</span> — <b>È ANDATA COSÌ</b> · <a href=\"https://www.spaziocinema.info/milano/eventi-e-rassegne/e-andata-cosi-lezione-di-cinema-con-il-regista-gianni-zanasi-michele-riondino-e-valentina-lodovini\" target=\"_blank\" rel=\"noopener\">dettagli ↗</a>",
       "<span class=\"when\">Lunedì 30 novembre, ore 21.30, Anteo Palazzo del Cinema, proiezione in lingua originale con sottotitoli in italiano</span> — <b>36° Noir in Festival: THE BLOOD COUNTESS di Ulrike Ottinger</b> · <a href=\"https://www.spaziocinema.info/milano/eventi-e-rassegne/36deg-noir-in-festival-the-blood-countess-di-ulrike-ottinger-in-sala-in-sala-la-protagonista-isabelle-huppert-e-dario-argento\" target=\"_blank\" rel=\"noopener\">dettagli ↗</a>",
       "<span class=\"when\">Giovedì 3 dicembre, ore 19.00, Anteo Palazzo del Cinema, proiezione in lingua originale con sottotitoli in italiano</span> — <b>36° Noir in Festival: THE NOMAD&#x27;S LEGACY di Marina Kunarova</b> · <a href=\"https://www.spaziocinema.info/milano/eventi-e-rassegne/36deg-noir-in-festival-the-nomads-legacy-di-marina-kunarova-in-sala-paul-schrader-che-ha-collaborato-al-soggetto-del-film\" target=\"_blank\" rel=\"noopener\">dettagli ↗</a>"
      ]
@@ -2488,9 +2234,6 @@ window.DATA = {
         "audio": "In italiano"
        },
        "shows": {
-        "2026-11-28": [
-         "19:15"
-        ],
         "2026-11-29": [
          "19:15"
         ]
@@ -2515,11 +2258,6 @@ window.DATA = {
         "audio": "In italiano"
        },
        "shows": {
-        "2026-11-28": [
-         "14:50",
-         "17:00",
-         "19:15"
-        ],
         "2026-11-29": [
          "14:50",
          "17:00",
@@ -2550,10 +2288,6 @@ window.DATA = {
         "audio": "In italiano"
        },
        "shows": {
-        "2026-11-28": [
-         "15:00",
-         "18:00"
-        ],
         "2026-11-29": [
          "15:00",
          "18:00"
@@ -2572,9 +2306,6 @@ window.DATA = {
         "sub": "sott. ITA"
        },
        "shows": {
-        "2026-11-28": [
-         "21:00"
-        ],
         "2026-11-29": [
          "21:00"
         ],
@@ -2602,11 +2333,6 @@ window.DATA = {
         "audio": "In italiano"
        },
        "shows": {
-        "2026-11-28": [
-         "14:50",
-         "17:00",
-         "19:10"
-        ],
         "2026-11-29": [
          "14:50",
          "17:00",
@@ -2616,30 +2342,6 @@ window.DATA = {
          "14:50",
          "17:00",
          "19:10"
-        ]
-       },
-       "anteprima": null
-      }
-     ]
-    },
-    {
-     "id": "klara-e-il-sole-film-in-inglese-book-club",
-     "title": "KLARA E IL SOLE | FILM IN INGLESE BOOK CLUB",
-     "dir": "Taika Waititi",
-     "cast": "Jenna Ortega, Amy Adams, Mia Tharia",
-     "meta": "116'",
-     "genre": "Fantasy, Drama",
-     "url": "https://www.ilregnodelcinema.com/colosseo/",
-     "poster": "https://www.ilregnodelcinema.com/cvu/modules/img_switcher.php?idfilm=49207&type=446&ext=jpg",
-     "slots": [
-      {
-       "lang": {
-        "cat": "eng",
-        "audio": "V.O. inglese"
-       },
-       "shows": {
-        "2026-11-28": [
-         "10:00"
         ]
        },
        "anteprima": null
@@ -2662,10 +2364,6 @@ window.DATA = {
         "audio": "In italiano"
        },
        "shows": {
-        "2026-11-28": [
-         "17:00",
-         "21:30"
-        ],
         "2026-11-29": [
          "17:00",
          "21:30"
@@ -2695,10 +2393,6 @@ window.DATA = {
         "audio": "In italiano"
        },
        "shows": {
-        "2026-11-28": [
-         "14:50",
-         "18:50"
-        ],
         "2026-11-29": [
          "14:50",
          "18:50"
@@ -2740,9 +2434,6 @@ window.DATA = {
         "audio": "In italiano"
        },
        "shows": {
-        "2026-11-28": [
-         "14:50"
-        ],
         "2026-11-29": [
          "14:50"
         ],
@@ -2770,10 +2461,6 @@ window.DATA = {
         "audio": "In italiano"
        },
        "shows": {
-        "2026-11-28": [
-         "15:00",
-         "17:10"
-        ],
         "2026-11-29": [
          "15:00",
          "17:10"
@@ -2792,9 +2479,6 @@ window.DATA = {
         "sub": "sott. ITA"
        },
        "shows": {
-        "2026-11-28": [
-         "21:30"
-        ],
         "2026-11-29": [
          "21:30"
         ],
@@ -2822,10 +2506,6 @@ window.DATA = {
         "audio": "In italiano (doppiato)"
        },
        "shows": {
-        "2026-11-28": [
-         "17:00",
-         "19:15"
-        ],
         "2026-11-29": [
          "17:00",
          "19:15"
@@ -2844,9 +2524,6 @@ window.DATA = {
         "sub": "sott. ITA"
        },
        "shows": {
-        "2026-11-28": [
-         "21:30"
-        ],
         "2026-11-29": [
          "21:30"
         ],
@@ -2874,10 +2551,6 @@ window.DATA = {
         "audio": "V.O. inglese"
        },
        "shows": {
-        "2026-11-28": [
-         "21:00",
-         "21:30"
-        ],
         "2026-11-29": [
          "21:00",
          "21:15"
