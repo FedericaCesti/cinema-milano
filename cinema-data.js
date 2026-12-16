@@ -1,5 +1,5 @@
 window.DATA = {
- "updated": "16/12/2026 03:54",
+ "updated": "16/12/2026 18:54",
  "updatedLong": "mercoledì 16 dicembre 2026",
  "today": "2026-12-16",
  "days": [
@@ -62,92 +62,6 @@ window.DATA = {
    "noDayText": "Nessuno spettacolo in questo giorno.",
    "films": [
     {
-     "id": "club-kid",
-     "title": "CLUB KID",
-     "dir": "Jordan Firstman",
-     "cast": "Colleen Camp, Jordan Firstman, Cara Delevingne e Diego Calva",
-     "meta": "Stati Uniti · 2026 · 122′",
-     "genre": null,
-     "url": "https://bandhi.it/bah/beltrade/production/club-kid/",
-     "poster": null,
-     "slots": [
-      {
-       "lang": {
-        "cat": "eng",
-        "audio": "V.O. inglese",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2026-12-16": [
-         "10:40"
-        ],
-        "2026-12-17": [
-         "19:30"
-        ],
-        "2026-12-18": [
-         "23:50"
-        ],
-        "2026-12-19": [
-         "21:50"
-        ],
-        "2026-12-20": [
-         "19:30"
-        ],
-        "2026-12-21": [
-         "11:30"
-        ],
-        "2026-12-22": [
-         "17:40"
-        ]
-       },
-       "tbd": []
-      }
-     ]
-    },
-    {
-     "id": "i-swear-e-piu-forte-di-me",
-     "title": "I SWEAR – È PIÙ FORTE DI ME",
-     "dir": "Kirk Jones",
-     "cast": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
-     "meta": "Regno Unito · Irlanda 2025 · 120′",
-     "genre": null,
-     "url": "https://bandhi.it/bah/beltrade/production/i-swear/",
-     "poster": null,
-     "slots": [
-      {
-       "lang": {
-        "cat": "vo",
-        "audio": "V.O. inglese · scozzese",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2026-12-16": [
-         "12:40"
-        ],
-        "2026-12-17": [
-         "21:40"
-        ],
-        "2026-12-18": [
-         "19:20"
-        ],
-        "2026-12-19": [
-         "17:50"
-        ],
-        "2026-12-20": [
-         "21:40"
-        ],
-        "2026-12-21": [
-         "13:40"
-        ],
-        "2026-12-22": [
-         "21:40"
-        ]
-       },
-       "tbd": []
-      }
-     ]
-    },
-    {
      "id": "succedera-questa-notte",
      "title": "SUCCEDERÀ QUESTA NOTTE",
      "dir": "Nanni Moretti",
@@ -165,7 +79,7 @@ window.DATA = {
        },
        "shows": {
         "2026-12-16": [
-         "14:50"
+         "20:10"
         ],
         "2026-12-17": [
          "13:10"
@@ -191,6 +105,31 @@ window.DATA = {
      ]
     },
     {
+     "id": "kiki-consegne-a-domicilio",
+     "title": "KIKI – CONSEGNE A DOMICILIO",
+     "dir": "Hayao Miyazaki",
+     "cast": null,
+     "meta": "Giappone · 1989 · 102′",
+     "genre": null,
+     "url": "https://bandhi.it/bah/beltrade/production/kiki-consegne-a-domicilio/",
+     "poster": null,
+     "slots": [
+      {
+       "lang": {
+        "cat": "vo",
+        "audio": "V.O. giapponese",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2026-12-16": [
+         "22:00"
+        ]
+       },
+       "tbd": []
+      }
+     ]
+    },
+    {
      "id": "il-corsetto",
      "title": "IL CORSETTO",
      "dir": "Louis Clichy",
@@ -207,9 +146,6 @@ window.DATA = {
         "sub": "sott. ITA"
        },
        "shows": {
-        "2026-12-16": [
-         "16:40"
-        ],
         "2026-12-17": [
          "11:30"
         ],
@@ -250,9 +186,6 @@ window.DATA = {
         "sub": "sott. ITA"
        },
        "shows": {
-        "2026-12-16": [
-         "18:20"
-        ],
         "2026-12-17": [
          "15:00"
         ],
@@ -261,31 +194,6 @@ window.DATA = {
         ],
         "2026-12-22": [
          "13:10"
-        ]
-       },
-       "tbd": []
-      }
-     ]
-    },
-    {
-     "id": "kiki-consegne-a-domicilio",
-     "title": "KIKI – CONSEGNE A DOMICILIO",
-     "dir": "Hayao Miyazaki",
-     "cast": null,
-     "meta": "Giappone · 1989 · 102′",
-     "genre": null,
-     "url": "https://bandhi.it/bah/beltrade/production/kiki-consegne-a-domicilio/",
-     "poster": null,
-     "slots": [
-      {
-       "lang": {
-        "cat": "vo",
-        "audio": "V.O. giapponese",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2026-12-16": [
-         "22:00"
         ]
        },
        "tbd": []
@@ -314,6 +222,86 @@ window.DATA = {
         ],
         "2026-12-20": [
          "10:40"
+        ]
+       },
+       "tbd": []
+      }
+     ]
+    },
+    {
+     "id": "club-kid",
+     "title": "CLUB KID",
+     "dir": "Jordan Firstman",
+     "cast": "Colleen Camp, Jordan Firstman, Cara Delevingne e Diego Calva",
+     "meta": "Stati Uniti · 2026 · 122′",
+     "genre": null,
+     "url": "https://bandhi.it/bah/beltrade/production/club-kid/",
+     "poster": null,
+     "slots": [
+      {
+       "lang": {
+        "cat": "eng",
+        "audio": "V.O. inglese",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2026-12-17": [
+         "19:30"
+        ],
+        "2026-12-18": [
+         "23:50"
+        ],
+        "2026-12-19": [
+         "21:50"
+        ],
+        "2026-12-20": [
+         "19:30"
+        ],
+        "2026-12-21": [
+         "11:30"
+        ],
+        "2026-12-22": [
+         "17:40"
+        ]
+       },
+       "tbd": []
+      }
+     ]
+    },
+    {
+     "id": "i-swear-e-piu-forte-di-me",
+     "title": "I SWEAR – È PIÙ FORTE DI ME",
+     "dir": "Kirk Jones",
+     "cast": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
+     "meta": "Regno Unito · Irlanda 2025 · 120′",
+     "genre": null,
+     "url": "https://bandhi.it/bah/beltrade/production/i-swear/",
+     "poster": null,
+     "slots": [
+      {
+       "lang": {
+        "cat": "vo",
+        "audio": "V.O. inglese · scozzese",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2026-12-17": [
+         "21:40"
+        ],
+        "2026-12-18": [
+         "19:20"
+        ],
+        "2026-12-19": [
+         "17:50"
+        ],
+        "2026-12-20": [
+         "21:40"
+        ],
+        "2026-12-21": [
+         "13:40"
+        ],
+        "2026-12-22": [
+         "21:40"
         ]
        },
        "tbd": []
@@ -535,18 +523,6 @@ window.DATA = {
         "audio": "In italiano (doppiato)"
        },
        "shows": {
-        "2026-12-16": [
-         {
-          "t": "10:30",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-il-caso-marie-claire_2026/879562#sala"
-         },
-         {
-          "t": "15:00",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-il-caso-marie-claire_2026/879082#sala"
-         }
-        ],
         "2026-12-17": [
          {
           "t": "17:10",
@@ -599,6 +575,30 @@ window.DATA = {
           "hall": "De amicis",
           "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-il-caso-marie-claire_2026/882516#sala"
          }
+        ],
+        "2026-12-21": [
+         {
+          "t": "17:10",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-il-caso-marie-claire_2026/883585#sala"
+         },
+         {
+          "t": "21:40",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-il-caso-marie-claire_2026/883586#sala"
+         }
+        ],
+        "2026-12-22": [
+         {
+          "t": "17:10",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-il-caso-marie-claire_2026/883587#sala"
+         },
+         {
+          "t": "21:30",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-il-caso-marie-claire_2026/883588#sala"
+         }
         ]
        }
       },
@@ -610,11 +610,6 @@ window.DATA = {
        },
        "shows": {
         "2026-12-16": [
-         {
-          "t": "17:00",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-caso-marie-claire-v-o-_2026-b4aae6a6-eb92-4615-a82f-89e5dda0be37/879086#sala"
-         },
          {
           "t": "21:30",
           "hall": "De amicis",
@@ -663,187 +658,24 @@ window.DATA = {
           "hall": "De amicis",
           "link": "https://anteo.spaziocinema.18tickets.it/film/il-caso-marie-claire-v-o-_2026-b4aae6a6-eb92-4615-a82f-89e5dda0be37/882521#sala"
          }
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "id": "i-swear-e-piu-forte-di-me",
-     "title": "I Swear - E' Piu' Forte di Me",
-     "orig": null,
-     "dir": "Kirk Jones",
-     "cast": "Robert Aramayo, Maxine Peake, Peter Mullan",
-     "meta": "Regno Unito · 2026 · 120′ · Dramma, Storia",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/v-o-sott-ita-i-swear-e-piu-forte-di-me",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/137328/3fe5e400-6146-4a12-a162-1343c12c6971.jpg",
-     "plot": "A quindici anni, john davidson riceve una diagnosi di sindrome di tourette. sfidando ogni difficoltà, affronta un'adolescenza complicata e il passaggio all'età adulta,…",
-     "age": "n/p",
-     "slots": [
-      {
-       "lang": {
-        "cat": "eng",
-        "audio": "V.O. inglese",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2026-12-16": [
+        ],
+        "2026-12-21": [
          {
-          "t": "10:00",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/879037#sala"
-         },
+          "t": "15:00",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-caso-marie-claire-v-o-_2026-b4aae6a6-eb92-4615-a82f-89e5dda0be37/883600#sala"
+         }
+        ],
+        "2026-12-22": [
          {
-          "t": "14:40",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/879039#sala"
+          "t": "15:00",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-caso-marie-claire-v-o-_2026-b4aae6a6-eb92-4615-a82f-89e5dda0be37/883601#sala"
          },
          {
           "t": "19:20",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/879038#sala"
-         }
-        ],
-        "2026-12-17": [
-         {
-          "t": "12:15",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/881238#sala"
-         },
-         {
-          "t": "16:50",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/881239#sala"
-         },
-         {
-          "t": "21:30",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/881242#sala"
-         }
-        ],
-        "2026-12-18": [
-         {
-          "t": "10:00",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/881241#sala"
-         },
-         {
-          "t": "16:50",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/881240#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/881432#sala"
-         }
-        ],
-        "2026-12-19": [
-         {
-          "t": "10:00",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/882557#sala"
-         },
-         {
-          "t": "16:50",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/882559#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/882558#sala"
-         }
-        ],
-        "2026-12-20": [
-         {
-          "t": "10:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/882563#sala"
-         },
-         {
-          "t": "16:50",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/882560#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/882562#sala"
-         }
-        ]
-       }
-      },
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano (doppiato)"
-       },
-       "shows": {
-        "2026-12-16": [
-         {
-          "t": "12:20",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/879045#sala"
-         },
-         {
-          "t": "17:00",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/879046#sala"
-         }
-        ],
-        "2026-12-17": [
-         {
-          "t": "14:30",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/881234#sala"
-         },
-         {
-          "t": "19:10",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/881235#sala"
-         }
-        ],
-        "2026-12-18": [
-         {
-          "t": "14:30",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/881236#sala"
-         },
-         {
-          "t": "19:10",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/881237#sala"
-         }
-        ],
-        "2026-12-19": [
-         {
-          "t": "14:30",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/882553#sala"
-         },
-         {
-          "t": "18:30",
-          "hall": "Nobel",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026-488be55c-c147-46ff-925c-08205e5c6d09/881501#sala"
-         },
-         {
-          "t": "19:10",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/882554#sala"
-         }
-        ],
-        "2026-12-20": [
-         {
-          "t": "14:30",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/882555#sala"
-         },
-         {
-          "t": "19:10",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/882556#sala"
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-caso-marie-claire-v-o-_2026-b4aae6a6-eb92-4615-a82f-89e5dda0be37/883602#sala"
          }
         ]
        }
@@ -870,21 +702,6 @@ window.DATA = {
        },
        "shows": {
         "2026-12-16": [
-         {
-          "t": "10:30",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-cd12c5cc-92dc-45a1-adf8-421895f1f8b5/879146#sala"
-         },
-         {
-          "t": "15:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/879195#sala"
-         },
-         {
-          "t": "17:00",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/878986#sala"
-         },
          {
           "t": "20:30",
           "hall": "Abadan",
@@ -915,6 +732,13 @@ window.DATA = {
           "t": "19:05",
           "hall": "Abadan",
           "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/882531#sala"
+         }
+        ],
+        "2026-12-22": [
+         {
+          "t": "20:30",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/883593#sala"
          }
         ]
        }
@@ -953,49 +777,19 @@ window.DATA = {
           "hall": "Abadan",
           "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/882546#sala"
          }
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "id": "mustang",
-     "title": "Mustang",
-     "orig": null,
-     "dir": "Kasia Smutniak",
-     "cast": "Kasia Smutniak, Pietro Taricone",
-     "meta": "Italia · 2026 · 105′ · Documentario",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/mustang-2",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/131091/7fa244b0-4597-4c4d-bf69-b7892c3ef9cf.jpg",
-     "plot": "Mustang è un racconto intimo e inedito che nasce dal primo viaggio compiuto nel 2003 insieme a pietro taricone nella remota regione del mustang e racconta oltre…",
-     "age": "T",
-     "slots": [
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano"
-       },
-       "shows": {
-        "2026-12-16": [
-         {
-          "t": "12:45",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/mustang_2026-37c257f2-75be-4e5a-9e97-fee4f4ec24ce/879065#sala"
-         }
         ],
-        "2026-12-19": [
+        "2026-12-21": [
          {
-          "t": "12:30",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/mustang_2026-37c257f2-75be-4e5a-9e97-fee4f4ec24ce/882549#sala"
-         }
-        ],
-        "2026-12-20": [
-         {
-          "t": "12:20",
+          "t": "16:40",
           "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/mustang_2026-37c257f2-75be-4e5a-9e97-fee4f4ec24ce/882550#sala"
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/883596#sala"
+         }
+        ],
+        "2026-12-22": [
+         {
+          "t": "15:00",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/883597#sala"
          }
         ]
        }
@@ -1023,11 +817,6 @@ window.DATA = {
        },
        "shows": {
         "2026-12-16": [
-         {
-          "t": "14:30",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/874609#sala"
-         },
          {
           "t": "19:00",
           "hall": "Rubino",
@@ -1071,6 +860,11 @@ window.DATA = {
           "t": "21:30",
           "hall": "Rubino",
           "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/881414#sala"
+         },
+         {
+          "t": "21:30",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/883322#sala"
          }
         ],
         "2026-12-19": [
@@ -1086,8 +880,8 @@ window.DATA = {
          },
          {
           "t": "21:30",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/882484#sala"
+          "hall": "Astra",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/883320#sala"
          }
         ],
         "2026-12-20": [
@@ -1103,8 +897,8 @@ window.DATA = {
          },
          {
           "t": "21:30",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/882481#sala"
+          "hall": "Astra",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/883321#sala"
          }
         ]
        }
@@ -1115,18 +909,6 @@ window.DATA = {
         "audio": "In italiano (doppiato)"
        },
        "shows": {
-        "2026-12-16": [
-         {
-          "t": "10:00",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre_2026-ceb6c14c-a9e7-476a-930b-854dc07aa968/874643#sala"
-         },
-         {
-          "t": "17:50",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre_2026-ceb6c14c-a9e7-476a-930b-854dc07aa968/874674#sala"
-         }
-        ],
         "2026-12-17": [
          {
           "t": "16:30",
@@ -1160,9 +942,9 @@ window.DATA = {
         ],
         "2026-12-20": [
          {
-          "t": "10:30",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre_2026-ceb6c14c-a9e7-476a-930b-854dc07aa968/882509#sala"
+          "t": "10:10",
+          "hall": "Astra",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre_2026-ceb6c14c-a9e7-476a-930b-854dc07aa968/883255#sala"
          },
          {
           "t": "16:10",
@@ -1200,11 +982,6 @@ window.DATA = {
        },
        "shows": {
         "2026-12-16": [
-         {
-          "t": "14:40",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-club-kid_2026/879051#sala"
-         },
          {
           "t": "19:20",
           "hall": "Abanella",
@@ -1294,16 +1071,6 @@ window.DATA = {
        "shows": {
         "2026-12-16": [
          {
-          "t": "10:00",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/club-kid_2026-8e3d4288-ea71-4823-9883-4f5dab8158f5/879141#sala"
-         },
-         {
-          "t": "17:00",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/club-kid_2026-8e3d4288-ea71-4823-9883-4f5dab8158f5/879057#sala"
-         },
-         {
           "t": "20:00",
           "hall": "Nobel",
           "link": "https://anteo.spaziocinema.18tickets.it/film/club-kid_2026-f9fa3256-1137-4fbb-a096-c4d52ed97579/880515#sala"
@@ -1345,9 +1112,9 @@ window.DATA = {
           "link": "https://anteo.spaziocinema.18tickets.it/film/club-kid_2026-8e3d4288-ea71-4823-9883-4f5dab8158f5/882535#sala"
          },
          {
-          "t": "21:45",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/club-kid_2026-8e3d4288-ea71-4823-9883-4f5dab8158f5/882532#sala"
+          "t": "21:31",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/club-kid_2026-8e3d4288-ea71-4823-9883-4f5dab8158f5/883323#sala"
          }
         ],
         "2026-12-20": [
@@ -1357,204 +1124,16 @@ window.DATA = {
           "link": "https://anteo.spaziocinema.18tickets.it/film/club-kid_2026-8e3d4288-ea71-4823-9883-4f5dab8158f5/882534#sala"
          },
          {
+          "t": "21:31",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/club-kid_2026-8e3d4288-ea71-4823-9883-4f5dab8158f5/883324#sala"
+         }
+        ],
+        "2026-12-21": [
+         {
           "t": "21:45",
           "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/club-kid_2026-8e3d4288-ea71-4823-9883-4f5dab8158f5/882533#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "id": "e-andata-cosi",
-     "title": "E' andata cosi'",
-     "orig": null,
-     "dir": "Gianni Zanasi",
-     "cast": "Michele Riondino, Valerio Mastandrea, Valentina Lodovini",
-     "meta": "Italia · 2026 · 120′ · Commedia",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/e-andata-cosi",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/133104/0eedd859-037e-4c3c-b520-1837b46f1575.jpg",
-     "plot": "Cecilia (valentina lodovini), determinata e appassionata, due figli a carico e tre relazioni fallite alle spalle. per fronteggiare un’improvvisa situazione di crisi…",
-     "age": "+10",
-     "slots": [
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano"
-       },
-       "shows": {
-        "2026-12-16": [
-         {
-          "t": "15:30",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/e-andata-cosi-_2026-cad44b00-81fc-403a-9fc9-8e62d5339877/879197#sala"
-         }
-        ],
-        "2026-12-17": [
-         {
-          "t": "12:10",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/e-andata-cosi-_2026-cad44b00-81fc-403a-9fc9-8e62d5339877/881317#sala"
-         }
-        ],
-        "2026-12-18": [
-         {
-          "t": "12:10",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/e-andata-cosi-_2026-cad44b00-81fc-403a-9fc9-8e62d5339877/881318#sala"
-         }
-        ],
-        "2026-12-19": [
-         {
-          "t": "12:10",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/e-andata-cosi-_2026-cad44b00-81fc-403a-9fc9-8e62d5339877/882548#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "id": "il-fuoco-che-ti-porti-dentro",
-     "title": "Il fuoco che ti porti dentro",
-     "orig": null,
-     "dir": "Edoardo De Angelis",
-     "cast": "Vanessa Scalera, Lino Musella, Elena Radonicich",
-     "meta": "Italia · 2026 · 94′ · Dramma",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/il-fuoco-che-ti-porti-dentro",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/130662/6624401f-5bf6-47d1-9e0b-0c517e2d92d2.jpg",
-     "plot": "Antonio, fuggito molti anni fa da napoli, ha costruito a milano una famiglia e una carriera di successo, lontano da sua madre angela, una donna esagerata nel bene e nel…",
-     "age": "10+",
-     "slots": [
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano"
-       },
-       "shows": {
-        "2026-12-16": [
-         {
-          "t": "15:00",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/879074#sala"
-         }
-        ],
-        "2026-12-17": [
-         {
-          "t": "12:30",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/881165#sala"
-         },
-         {
-          "t": "14:30",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/881160#sala"
-         }
-        ],
-        "2026-12-18": [
-         {
-          "t": "13:10",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/881187#sala"
-         },
-         {
-          "t": "14:30",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/881185#sala"
-         },
-         {
-          "t": "21:30",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/881186#sala"
-         }
-        ],
-        "2026-12-19": [
-         {
-          "t": "12:30",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/882485#sala"
-         },
-         {
-          "t": "14:30",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/882489#sala"
-         },
-         {
-          "t": "21:30",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/882488#sala"
-         }
-        ],
-        "2026-12-20": [
-         {
-          "t": "12:30",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/882486#sala"
-         },
-         {
-          "t": "14:30",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/882490#sala"
-         },
-         {
-          "t": "21:30",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/882487#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "id": "l-essere-amato",
-     "title": "L'essere amato",
-     "orig": "el ser querido",
-     "dir": "Rodrigo Sorogoyen",
-     "cast": "Javier Bardem, Victoria Luengo, Melina Matthews",
-     "meta": "Spagna · 2026 · 135′ · Dramma",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/lessere-amato-el-ser-querido",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/128354/a321627a-cc54-4b46-b7a3-2d9381118dda.jpg",
-     "plot": "Racconta la storia dell’acclamato regista esteban martínez che dopo anni di silenzio, si ritrova a lavorare con la figlia emilia, attrice in cerca di notorietà dopo un…",
-     "age": "T",
-     "slots": [
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano (doppiato)"
-       },
-       "shows": {
-        "2026-12-16": [
-         {
-          "t": "12:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/l-essere-amato-el-ser-querido-_2026-15492c65-2ff2-4ee0-9aa0-0068d59d7b60/879143#sala"
-         }
-        ],
-        "2026-12-18": [
-         {
-          "t": "12:10",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/l-essere-amato-el-ser-querido-_2026-15492c65-2ff2-4ee0-9aa0-0068d59d7b60/881316#sala"
-         }
-        ],
-        "2026-12-19": [
-         {
-          "t": "12:10",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/l-essere-amato-el-ser-querido-_2026-15492c65-2ff2-4ee0-9aa0-0068d59d7b60/882564#sala"
-         }
-        ],
-        "2026-12-20": [
-         {
-          "t": "12:05",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/l-essere-amato-el-ser-querido-_2026-15492c65-2ff2-4ee0-9aa0-0068d59d7b60/882565#sala"
+          "link": "https://anteo.spaziocinema.18tickets.it/film/club-kid_2026-8e3d4288-ea71-4823-9883-4f5dab8158f5/883657#sala"
          }
         ]
        }
@@ -1582,16 +1161,6 @@ window.DATA = {
        "shows": {
         "2026-12-16": [
          {
-          "t": "10:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/l-ultimo-tiziano_2026/878399#sala"
-         },
-         {
-          "t": "17:15",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/l-ultimo-tiziano_2026/878398#sala"
-         },
-         {
           "t": "19:45",
           "hall": "De amicis",
           "link": "https://anteo.spaziocinema.18tickets.it/film/l-ultimo-tiziano_2026/878400#sala"
@@ -1602,116 +1171,212 @@ window.DATA = {
      ]
     },
     {
-     "id": "novembre-1963-l-assassinio-di-j-f-kennedy",
-     "title": "Novembre 1963 - l'assassinio di j.f. kennedy",
+     "id": "i-swear-e-piu-forte-di-me",
+     "title": "I Swear - E' Piu' Forte di Me",
      "orig": null,
-     "dir": "Roland Joffé",
-     "cast": "John Travolta, Robert Carlyle, Dermot Mulroney",
-     "meta": "Canada · 2026 · 106′ · Crime, Dramma, Thriller",
+     "dir": "Kirk Jones",
+     "cast": "Robert Aramayo, Maxine Peake, Peter Mullan",
+     "meta": "Regno Unito · 2026 · 120′ · Dramma, Storia",
      "genre": null,
-     "url": "https://www.spaziocinema.info/film/novembre-1963-lassassinio-di-j-f-kennedy",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/136439/236faf1f-49f1-432f-aae3-72f88ea04636.jpg",
-     "plot": "Il film narra le 48 ore successive all'assassinio del presidente john f. kennedy, l'ipotetico coinvolgimento di sam giancana e della \"chicago outfit\", e una presunta…",
+     "url": "https://www.spaziocinema.info/film/v-o-sott-ita-i-swear-e-piu-forte-di-me",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/137328/3fe5e400-6146-4a12-a162-1343c12c6971.jpg",
+     "plot": "A quindici anni, john davidson riceve una diagnosi di sindrome di tourette. sfidando ogni difficoltà, affronta un'adolescenza complicata e il passaggio all'età adulta,…",
      "age": "n/p",
      "slots": [
       {
        "lang": {
-        "cat": "ita",
-        "audio": "In italiano (doppiato)"
-       },
-       "shows": {
-        "2026-12-16": [
-         {
-          "t": "12:20",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/novembre-1963-l-assassinio-di-j-f-kennedy_2026/879142#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "id": "il-corsetto",
-     "title": "Il corsetto",
-     "orig": "le corset",
-     "dir": "Louis Clichy",
-     "cast": "Gary Clichy, Rod Paradot, Dimitri Colas",
-     "meta": "Francia · 2026 · 90′ · Animazione, Dramma, Famiglia",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/il-corsetto-le-corset",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/137691/5a16be11-5953-4ee4-a12c-a8dba51ff2ec.jpg",
-     "plot": "Anni '80, beauce: l'undicenne christophe, con una grave scoliosi, deve indossare un corsetto di ferro e viene deriso a scuola. trova rifugio nella musica come…",
-     "age": "n/p",
-     "slots": [
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano (doppiato)"
-       },
-       "shows": {
-        "2026-12-16": [
-         {
-          "t": "12:40",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-corsetto-le-corset-_2026-650a2ac8-5ca1-42ef-8a71-dafb858e7597/879062#sala"
-         }
-        ],
-        "2026-12-18": [
-         {
-          "t": "14:30",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-corsetto-le-corset-_2026-650a2ac8-5ca1-42ef-8a71-dafb858e7597/881436#sala"
-         }
-        ],
-        "2026-12-19": [
-         {
-          "t": "10:30",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-corsetto-le-corset-_2026-650a2ac8-5ca1-42ef-8a71-dafb858e7597/882537#sala"
-         },
-         {
-          "t": "14:30",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-corsetto-le-corset-_2026-650a2ac8-5ca1-42ef-8a71-dafb858e7597/882538#sala"
-         }
-        ],
-        "2026-12-20": [
-         {
-          "t": "14:30",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-corsetto-le-corset-_2026-650a2ac8-5ca1-42ef-8a71-dafb858e7597/882539#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "id": "lei-che-brilla-nella-battaglia",
-     "title": "Lei che brilla nella battaglia",
-     "orig": null,
-     "dir": "Joséphine Japy",
-     "cast": "Mélanie Laurent, Pierre Yves Cardinal, Sarah Pachoud",
-     "meta": "Francia · 2025 · 95′ · Dramma",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/lei-che-brilla-nella-battaglia",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/136441/b36eea9b-6bf7-449c-a8ed-47dd504219a7.jpg",
-     "plot": "Una famiglia è alle prese con una malattia non diagnosticata della tredicenne bertille. suor marion trova conforto in una relazione. una nuova diagnosi rimodella il loro…",
-     "age": "T",
-     "slots": [
-      {
-       "lang": {
-        "cat": "vo",
-        "audio": "V.O. francese",
+        "cat": "eng",
+        "audio": "V.O. inglese",
         "sub": "sott. ITA"
        },
        "shows": {
         "2026-12-16": [
          {
-          "t": "12:30",
+          "t": "19:20",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/879038#sala"
+         }
+        ],
+        "2026-12-17": [
+         {
+          "t": "12:15",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/881238#sala"
+         },
+         {
+          "t": "16:50",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/881239#sala"
+         },
+         {
+          "t": "21:30",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/881242#sala"
+         }
+        ],
+        "2026-12-18": [
+         {
+          "t": "10:00",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/881241#sala"
+         },
+         {
+          "t": "16:50",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/881240#sala"
+         },
+         {
+          "t": "21:50",
           "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/lei-che-brilla-nella-battaglia_2025-d9e1cc6b-d164-4ab0-809c-f759185a6765/879140#sala"
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/881432#sala"
+         }
+        ],
+        "2026-12-19": [
+         {
+          "t": "10:00",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/882557#sala"
+         },
+         {
+          "t": "16:50",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/882559#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/882558#sala"
+         }
+        ],
+        "2026-12-20": [
+         {
+          "t": "10:00",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/882563#sala"
+         },
+         {
+          "t": "16:50",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/882560#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/882562#sala"
+         }
+        ],
+        "2026-12-21": [
+         {
+          "t": "10:00",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/883652#sala"
+         },
+         {
+          "t": "16:50",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/883615#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/883651#sala"
+         }
+        ],
+        "2026-12-22": [
+         {
+          "t": "16:50",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/883616#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/883650#sala"
+         }
+        ]
+       }
+      },
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano (doppiato)"
+       },
+       "shows": {
+        "2026-12-17": [
+         {
+          "t": "14:30",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/881234#sala"
+         },
+         {
+          "t": "19:10",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/881235#sala"
+         }
+        ],
+        "2026-12-18": [
+         {
+          "t": "14:30",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/881236#sala"
+         },
+         {
+          "t": "19:10",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/881237#sala"
+         }
+        ],
+        "2026-12-19": [
+         {
+          "t": "14:30",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/882553#sala"
+         },
+         {
+          "t": "18:30",
+          "hall": "Nobel",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026-488be55c-c147-46ff-925c-08205e5c6d09/881501#sala"
+         },
+         {
+          "t": "19:10",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/882554#sala"
+         }
+        ],
+        "2026-12-20": [
+         {
+          "t": "14:30",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/882555#sala"
+         },
+         {
+          "t": "19:10",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/882556#sala"
+         }
+        ],
+        "2026-12-21": [
+         {
+          "t": "14:30",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/883607#sala"
+         },
+         {
+          "t": "19:15",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/883614#sala"
+         }
+        ],
+        "2026-12-22": [
+         {
+          "t": "14:30",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/883608#sala"
+         },
+         {
+          "t": "19:10",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/883609#sala"
          }
         ]
        }
@@ -1799,11 +1464,6 @@ window.DATA = {
        "shows": {
         "2026-12-16": [
          {
-          "t": "15:00",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/wild-horse-nine_2026-9a4c11f3-5920-4421-9817-dd68613d6ff0/879132#sala"
-         },
-         {
           "t": "21:40",
           "hall": "Obraz",
           "link": "https://anteo.spaziocinema.18tickets.it/film/wild-horse-nine_2026-9a4c11f3-5920-4421-9817-dd68613d6ff0/879198#sala"
@@ -1866,13 +1526,6 @@ window.DATA = {
         "sub": "sott. ITA"
        },
        "shows": {
-        "2026-12-16": [
-         {
-          "t": "17:15",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-wild-horse-nine_2026-404dad21-a6e6-4504-8b17-3c520efd67c3/879139#sala"
-         }
-        ],
         "2026-12-17": [
          {
           "t": "19:20",
@@ -1930,26 +1583,6 @@ window.DATA = {
        },
        "shows": {
         "2026-12-16": [
-         {
-          "t": "10:20",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/879560#sala"
-         },
-         {
-          "t": "12:30",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/879006#sala"
-         },
-         {
-          "t": "14:40",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/879007#sala"
-         },
-         {
-          "t": "16:50",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/879008#sala"
-         },
          {
           "t": "19:30",
           "hall": "Astra",
@@ -2047,9 +1680,9 @@ window.DATA = {
           "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/882472#sala"
          },
          {
-          "t": "21:30",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/882473#sala"
+          "t": "21:45",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/883325#sala"
          }
         ],
         "2026-12-20": [
@@ -2084,9 +1717,68 @@ window.DATA = {
           "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/882477#sala"
          },
          {
-          "t": "21:30",
+          "t": "21:45",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/883326#sala"
+         }
+        ],
+        "2026-12-21": [
+         {
+          "t": "10:00",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/883574#sala"
+         },
+         {
+          "t": "12:35",
           "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/882478#sala"
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/883551#sala"
+         },
+         {
+          "t": "14:40",
+          "hall": "Astra",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/883552#sala"
+         },
+         {
+          "t": "16:50",
+          "hall": "Astra",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/883553#sala"
+         },
+         {
+          "t": "19:10",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/883573#sala"
+         },
+         {
+          "t": "21:30",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/883572#sala"
+         }
+        ],
+        "2026-12-22": [
+         {
+          "t": "12:45",
+          "hall": "Astra",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/883554#sala"
+         },
+         {
+          "t": "15:00",
+          "hall": "Astra",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/883555#sala"
+         },
+         {
+          "t": "17:10",
+          "hall": "Astra",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/883556#sala"
+         },
+         {
+          "t": "19:20",
+          "hall": "Astra",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/883557#sala"
+         },
+         {
+          "t": "21:45",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/883571#sala"
          }
         ]
        }
@@ -2170,6 +1862,20 @@ window.DATA = {
           "hall": "De amicis",
           "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-la-gradiva_2026-2973e5c9-781b-48e6-8496-24c5560ef039/882529#sala"
          }
+        ],
+        "2026-12-21": [
+         {
+          "t": "12:15",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-la-gradiva_2026-2973e5c9-781b-48e6-8496-24c5560ef039/883653#sala"
+         }
+        ],
+        "2026-12-22": [
+         {
+          "t": "12:15",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-la-gradiva_2026-2973e5c9-781b-48e6-8496-24c5560ef039/883656#sala"
+         }
         ]
        }
       }
@@ -2219,6 +1925,11 @@ window.DATA = {
           "t": "19:00",
           "hall": "Excelsior",
           "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-939dea5d-27ab-433a-a322-600bcdb763f1/880086#sala"
+         },
+         {
+          "t": "20:00",
+          "hall": "Nobel",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-7eddf3aa-6a3e-4281-91e0-f5816d8f6666/883188#sala"
          },
          {
           "t": "20:30",
@@ -2337,6 +2048,155 @@ window.DATA = {
           "t": "20:00",
           "hall": "Nobel",
           "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-7eddf3aa-6a3e-4281-91e0-f5816d8f6666/881474#sala"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "e-andata-cosi",
+     "title": "E' andata cosi'",
+     "orig": null,
+     "dir": "Gianni Zanasi",
+     "cast": "Michele Riondino, Valerio Mastandrea, Valentina Lodovini",
+     "meta": "Italia · 2026 · 120′ · Commedia",
+     "genre": null,
+     "url": "https://www.spaziocinema.info/film/e-andata-cosi",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/133104/0eedd859-037e-4c3c-b520-1837b46f1575.jpg",
+     "plot": "Cecilia (valentina lodovini), determinata e appassionata, due figli a carico e tre relazioni fallite alle spalle. per fronteggiare un’improvvisa situazione di crisi…",
+     "age": "+10",
+     "slots": [
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano"
+       },
+       "shows": {
+        "2026-12-17": [
+         {
+          "t": "12:10",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/e-andata-cosi-_2026-cad44b00-81fc-403a-9fc9-8e62d5339877/881317#sala"
+         }
+        ],
+        "2026-12-18": [
+         {
+          "t": "12:10",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/e-andata-cosi-_2026-cad44b00-81fc-403a-9fc9-8e62d5339877/881318#sala"
+         }
+        ],
+        "2026-12-19": [
+         {
+          "t": "12:10",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/e-andata-cosi-_2026-cad44b00-81fc-403a-9fc9-8e62d5339877/882548#sala"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "il-fuoco-che-ti-porti-dentro",
+     "title": "Il fuoco che ti porti dentro",
+     "orig": null,
+     "dir": "Edoardo De Angelis",
+     "cast": "Vanessa Scalera, Lino Musella, Elena Radonicich",
+     "meta": "Italia · 2026 · 94′ · Dramma",
+     "genre": null,
+     "url": "https://www.spaziocinema.info/film/il-fuoco-che-ti-porti-dentro",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/130662/6624401f-5bf6-47d1-9e0b-0c517e2d92d2.jpg",
+     "plot": "Antonio, fuggito molti anni fa da napoli, ha costruito a milano una famiglia e una carriera di successo, lontano da sua madre angela, una donna esagerata nel bene e nel…",
+     "age": "10+",
+     "slots": [
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano"
+       },
+       "shows": {
+        "2026-12-17": [
+         {
+          "t": "12:30",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/881165#sala"
+         },
+         {
+          "t": "14:30",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/881160#sala"
+         }
+        ],
+        "2026-12-18": [
+         {
+          "t": "13:10",
+          "hall": "Astra",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/881187#sala"
+         },
+         {
+          "t": "14:30",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/881185#sala"
+         }
+        ],
+        "2026-12-19": [
+         {
+          "t": "12:30",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/882485#sala"
+         },
+         {
+          "t": "14:30",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/882489#sala"
+         },
+         {
+          "t": "21:30",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/882488#sala"
+         }
+        ],
+        "2026-12-20": [
+         {
+          "t": "12:30",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/882486#sala"
+         },
+         {
+          "t": "14:30",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/882490#sala"
+         },
+         {
+          "t": "21:30",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/882487#sala"
+         }
+        ],
+        "2026-12-21": [
+         {
+          "t": "12:30",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/883575#sala"
+         },
+         {
+          "t": "15:00",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/883584#sala"
+         }
+        ],
+        "2026-12-22": [
+         {
+          "t": "12:30",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/883576#sala"
+         },
+         {
+          "t": "13:10",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/883583#sala"
          }
         ]
        }
@@ -2492,6 +2352,62 @@ window.DATA = {
      ]
     },
     {
+     "id": "il-corsetto",
+     "title": "Il corsetto",
+     "orig": "le corset",
+     "dir": "Louis Clichy",
+     "cast": "Gary Clichy, Rod Paradot, Dimitri Colas",
+     "meta": "Francia · 2026 · 90′ · Animazione, Dramma, Famiglia",
+     "genre": null,
+     "url": "https://www.spaziocinema.info/film/il-corsetto-le-corset",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/137691/5a16be11-5953-4ee4-a12c-a8dba51ff2ec.jpg",
+     "plot": "Anni '80, beauce: l'undicenne christophe, con una grave scoliosi, deve indossare un corsetto di ferro e viene deriso a scuola. trova rifugio nella musica come…",
+     "age": "n/p",
+     "slots": [
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano (doppiato)"
+       },
+       "shows": {
+        "2026-12-17": [
+         {
+          "t": "14:30",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-corsetto-le-corset-_2026-650a2ac8-5ca1-42ef-8a71-dafb858e7597/883353#sala"
+         }
+        ],
+        "2026-12-18": [
+         {
+          "t": "14:30",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-corsetto-le-corset-_2026-650a2ac8-5ca1-42ef-8a71-dafb858e7597/881436#sala"
+         }
+        ],
+        "2026-12-19": [
+         {
+          "t": "10:30",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-corsetto-le-corset-_2026-650a2ac8-5ca1-42ef-8a71-dafb858e7597/882537#sala"
+         },
+         {
+          "t": "14:30",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-corsetto-le-corset-_2026-650a2ac8-5ca1-42ef-8a71-dafb858e7597/882538#sala"
+         }
+        ],
+        "2026-12-20": [
+         {
+          "t": "14:30",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-corsetto-le-corset-_2026-650a2ac8-5ca1-42ef-8a71-dafb858e7597/882539#sala"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
      "id": "per-sempre",
      "title": "Per sempre",
      "orig": null,
@@ -2515,6 +2431,87 @@ window.DATA = {
           "t": "19:30",
           "hall": "Astoria",
           "link": "https://anteo.spaziocinema.18tickets.it/film/per-sempre_2026/865533#sala"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "l-essere-amato",
+     "title": "L'essere amato",
+     "orig": "el ser querido",
+     "dir": "Rodrigo Sorogoyen",
+     "cast": "Javier Bardem, Victoria Luengo, Melina Matthews",
+     "meta": "Spagna · 2026 · 135′ · Dramma",
+     "genre": null,
+     "url": "https://www.spaziocinema.info/film/lessere-amato-el-ser-querido",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/128354/a321627a-cc54-4b46-b7a3-2d9381118dda.jpg",
+     "plot": "Racconta la storia dell’acclamato regista esteban martínez che dopo anni di silenzio, si ritrova a lavorare con la figlia emilia, attrice in cerca di notorietà dopo un…",
+     "age": "T",
+     "slots": [
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano (doppiato)"
+       },
+       "shows": {
+        "2026-12-18": [
+         {
+          "t": "12:10",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/l-essere-amato-el-ser-querido-_2026-15492c65-2ff2-4ee0-9aa0-0068d59d7b60/881316#sala"
+         }
+        ],
+        "2026-12-19": [
+         {
+          "t": "12:10",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/l-essere-amato-el-ser-querido-_2026-15492c65-2ff2-4ee0-9aa0-0068d59d7b60/882564#sala"
+         }
+        ],
+        "2026-12-20": [
+         {
+          "t": "12:05",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/l-essere-amato-el-ser-querido-_2026-15492c65-2ff2-4ee0-9aa0-0068d59d7b60/882565#sala"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "mustang",
+     "title": "Mustang",
+     "orig": null,
+     "dir": "Kasia Smutniak",
+     "cast": "Kasia Smutniak, Pietro Taricone",
+     "meta": "Italia · 2026 · 105′ · Documentario",
+     "genre": null,
+     "url": "https://www.spaziocinema.info/film/mustang-2",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/131091/7fa244b0-4597-4c4d-bf69-b7892c3ef9cf.jpg",
+     "plot": "Mustang è un racconto intimo e inedito che nasce dal primo viaggio compiuto nel 2003 insieme a pietro taricone nella remota regione del mustang e racconta oltre…",
+     "age": "T",
+     "slots": [
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano"
+       },
+       "shows": {
+        "2026-12-19": [
+         {
+          "t": "12:30",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/mustang_2026-37c257f2-75be-4e5a-9e97-fee4f4ec24ce/882549#sala"
+         }
+        ],
+        "2026-12-20": [
+         {
+          "t": "12:20",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/mustang_2026-37c257f2-75be-4e5a-9e97-fee4f4ec24ce/882550#sala"
          }
         ]
        }
@@ -2573,9 +2570,9 @@ window.DATA = {
        "shows": {
         "2026-12-20": [
          {
-          "t": "10:30",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-cerchio-the-circle-_2000-56213c0d-fdb8-443b-8cbc-b47c7912737f/882429#sala"
+          "t": "10:31",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-cerchio-the-circle-_2000-56213c0d-fdb8-443b-8cbc-b47c7912737f/883254#sala"
          }
         ]
        }
@@ -2658,7 +2655,8 @@ window.DATA = {
       {
        "lang": {
         "cat": "eng",
-        "audio": "V.O. inglese"
+        "audio": "V.O. inglese",
+        "sub": "sott. ITA"
        },
        "shows": {
         "2026-12-16": [
