@@ -1,5 +1,5 @@
 window.DATA = {
- "updated": "26/12/2026 15:06",
+ "updated": "26/12/2026 21:04",
  "updatedLong": "sabato 26 dicembre 2026",
  "today": "2026-12-26",
  "days": [
@@ -61,169 +61,6 @@ window.DATA = {
    "keepVisible": false,
    "noDayText": "Nessuno spettacolo in questo giorno.",
    "films": [
-    {
-     "id": "il-gatto-col-cappello",
-     "title": "IL GATTO COL CAPPELLO",
-     "dir": "Alessandro Carloni, Erica Rivinoja",
-     "cast": null,
-     "meta": "Stati Uniti · 2026 · 91′",
-     "genre": null,
-     "url": "https://bandhi.it/bah/beltrade/production/il-gatto-col-cappello/",
-     "poster": null,
-     "slots": [
-      {
-       "lang": {
-        "cat": "vo",
-        "audio": "V.O."
-       },
-       "shows": {
-        "2026-12-26": [
-         "10:40"
-        ],
-        "2026-12-28": [
-         "15:50"
-        ],
-        "2026-12-30": [
-         "14:50"
-        ]
-       },
-       "tbd": []
-      }
-     ]
-    },
-    {
-     "id": "la-gradiva",
-     "title": "LA GRADIVA",
-     "dir": "Marine Atlan",
-     "cast": "Antonia Buresi, Colas Quignard, Suzanne Gerin, Mitia Capellier-Audat",
-     "meta": "Francia · 2026 · 145′",
-     "genre": null,
-     "url": "https://bandhi.it/bah/beltrade/production/la-gradiva/",
-     "poster": null,
-     "slots": [
-      {
-       "lang": {
-        "cat": "vo",
-        "audio": "V.O. francese · italiano · inglese · napoletano",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2026-12-26": [
-         "12:40"
-        ],
-        "2026-12-28": [
-         "13:10"
-        ],
-        "2026-12-30": [
-         "16:50"
-        ]
-       },
-       "tbd": []
-      }
-     ]
-    },
-    {
-     "id": "succedera-questa-notte",
-     "title": "SUCCEDERÀ QUESTA NOTTE",
-     "dir": "Nanni Moretti",
-     "cast": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot, Angela Finocchiaro, Melina Åkerman",
-     "meta": "Italia · Francia · Spagna · 2026 · 103′",
-     "genre": null,
-     "url": "https://bandhi.it/bah/beltrade/production/succedera-questa-notte/",
-     "poster": null,
-     "slots": [
-      {
-       "lang": {
-        "cat": "vo",
-        "audio": "V.O. italiano · inglese · francese",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2026-12-26": [
-         "15:20"
-        ],
-        "2026-12-27": [
-         "13:30"
-        ],
-        "2026-12-28": [
-         "17:50"
-        ],
-        "2026-12-29": [
-         "19:20"
-        ],
-        "2026-12-30": [
-         "10:50"
-        ]
-       },
-       "tbd": []
-      }
-     ]
-    },
-    {
-     "id": "wild-horse-nine",
-     "title": "WILD HORSE NINE",
-     "dir": "Martin McDonagh",
-     "cast": "John Malkovich, Sam Rockwell e Steve Buscemi",
-     "meta": "Regno Unito · Stati Uniti · Cile · 2026 · 101′",
-     "genre": null,
-     "url": "https://bandhi.it/bah/beltrade/production/wild-horse-nine/",
-     "poster": null,
-     "slots": [
-      {
-       "lang": {
-        "cat": "eng",
-        "audio": "V.O. inglese",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2026-12-26": [
-         "17:10"
-        ],
-        "2026-12-30": [
-         "21:40"
-        ]
-       },
-       "tbd": []
-      }
-     ]
-    },
-    {
-     "id": "club-kid",
-     "title": "CLUB KID",
-     "dir": "Jordan Firstman",
-     "cast": "Colleen Camp, Jordan Firstman, Cara Delevingne e Diego Calva",
-     "meta": "Stati Uniti · 2026 · 122′",
-     "genre": null,
-     "url": "https://bandhi.it/bah/beltrade/production/club-kid/",
-     "poster": null,
-     "slots": [
-      {
-       "lang": {
-        "cat": "eng",
-        "audio": "V.O. inglese",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2026-12-26": [
-         "19:20"
-        ],
-        "2026-12-27": [
-         "21:40"
-        ],
-        "2026-12-28": [
-         "11:00"
-        ],
-        "2026-12-29": [
-         "15:00"
-        ],
-        "2026-12-30": [
-         "19:30"
-        ]
-       },
-       "tbd": []
-      }
-     ]
-    },
     {
      "id": "i-swear-e-piu-forte-di-me",
      "title": "I SWEAR – È PIÙ FORTE DI ME",
@@ -315,6 +152,40 @@ window.DATA = {
      ]
     },
     {
+     "id": "succedera-questa-notte",
+     "title": "SUCCEDERÀ QUESTA NOTTE",
+     "dir": "Nanni Moretti",
+     "cast": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot, Angela Finocchiaro, Melina Åkerman",
+     "meta": "Italia · Francia · Spagna · 2026 · 103′",
+     "genre": null,
+     "url": "https://bandhi.it/bah/beltrade/production/succedera-questa-notte/",
+     "poster": null,
+     "slots": [
+      {
+       "lang": {
+        "cat": "vo",
+        "audio": "V.O. italiano · inglese · francese",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2026-12-27": [
+         "13:30"
+        ],
+        "2026-12-28": [
+         "17:50"
+        ],
+        "2026-12-29": [
+         "19:20"
+        ],
+        "2026-12-30": [
+         "10:50"
+        ]
+       },
+       "tbd": []
+      }
+     ]
+    },
+    {
      "id": "la-gabbianella-e-il-gatto",
      "title": "LA GABBIANELLA E IL GATTO",
      "dir": "Enzo D’Alò",
@@ -367,6 +238,95 @@ window.DATA = {
      ]
     },
     {
+     "id": "club-kid",
+     "title": "CLUB KID",
+     "dir": "Jordan Firstman",
+     "cast": "Colleen Camp, Jordan Firstman, Cara Delevingne e Diego Calva",
+     "meta": "Stati Uniti · 2026 · 122′",
+     "genre": null,
+     "url": "https://bandhi.it/bah/beltrade/production/club-kid/",
+     "poster": null,
+     "slots": [
+      {
+       "lang": {
+        "cat": "eng",
+        "audio": "V.O. inglese",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2026-12-27": [
+         "21:40"
+        ],
+        "2026-12-28": [
+         "11:00"
+        ],
+        "2026-12-29": [
+         "15:00"
+        ],
+        "2026-12-30": [
+         "19:30"
+        ]
+       },
+       "tbd": []
+      }
+     ]
+    },
+    {
+     "id": "la-gradiva",
+     "title": "LA GRADIVA",
+     "dir": "Marine Atlan",
+     "cast": "Antonia Buresi, Colas Quignard, Suzanne Gerin, Mitia Capellier-Audat",
+     "meta": "Francia · 2026 · 145′",
+     "genre": null,
+     "url": "https://bandhi.it/bah/beltrade/production/la-gradiva/",
+     "poster": null,
+     "slots": [
+      {
+       "lang": {
+        "cat": "vo",
+        "audio": "V.O. francese · italiano · inglese · napoletano",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2026-12-28": [
+         "13:10"
+        ],
+        "2026-12-30": [
+         "16:50"
+        ]
+       },
+       "tbd": []
+      }
+     ]
+    },
+    {
+     "id": "il-gatto-col-cappello",
+     "title": "IL GATTO COL CAPPELLO",
+     "dir": "Alessandro Carloni, Erica Rivinoja",
+     "cast": null,
+     "meta": "Stati Uniti · 2026 · 91′",
+     "genre": null,
+     "url": "https://bandhi.it/bah/beltrade/production/il-gatto-col-cappello/",
+     "poster": null,
+     "slots": [
+      {
+       "lang": {
+        "cat": "vo",
+        "audio": "V.O."
+       },
+       "shows": {
+        "2026-12-28": [
+         "15:50"
+        ],
+        "2026-12-30": [
+         "14:50"
+        ]
+       },
+       "tbd": []
+      }
+     ]
+    },
+    {
      "id": "il-caso-marie-claire",
      "title": "IL CASO MARIE-CLAIRE",
      "dir": "Lauriane Escaffre, Yvonnick Muller",
@@ -409,6 +369,31 @@ window.DATA = {
        },
        "shows": {
         "2026-12-29": [
+         "21:40"
+        ]
+       },
+       "tbd": []
+      }
+     ]
+    },
+    {
+     "id": "wild-horse-nine",
+     "title": "WILD HORSE NINE",
+     "dir": "Martin McDonagh",
+     "cast": "John Malkovich, Sam Rockwell e Steve Buscemi",
+     "meta": "Regno Unito · Stati Uniti · Cile · 2026 · 101′",
+     "genre": null,
+     "url": "https://bandhi.it/bah/beltrade/production/wild-horse-nine/",
+     "poster": null,
+     "slots": [
+      {
+       "lang": {
+        "cat": "eng",
+        "audio": "V.O. inglese",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2026-12-30": [
          "21:40"
         ]
        },
@@ -489,6 +474,29 @@ window.DATA = {
        "tbd": []
       }
      ]
+    },
+    {
+     "id": "werwulf",
+     "title": "WERWULF",
+     "dir": "Robert Eggers",
+     "cast": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp",
+     "meta": "Regno UnitoStati Uniti · 2026 · 120′",
+     "genre": null,
+     "url": "https://bandhi.it/bah/beltrade/production/werwulf/",
+     "poster": null,
+     "slots": [
+      {
+       "lang": {
+        "cat": "vo",
+        "audio": "V.O. inglese antico · inglese",
+        "sub": "sott. ITA"
+       },
+       "shows": {},
+       "tbd": [
+        "2027-01-01"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -527,11 +535,6 @@ window.DATA = {
        },
        "shows": {
         "2026-12-26": [
-         {
-          "t": "17:00",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/886523#sala"
-         },
          {
           "t": "21:40",
           "hall": "Abanella",
@@ -632,13 +635,6 @@ window.DATA = {
         "sub": "sott. ITA"
        },
        "shows": {
-        "2026-12-26": [
-         {
-          "t": "19:20",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/886538#sala"
-         }
-        ],
         "2026-12-27": [
          {
           "t": "10:00",
@@ -748,16 +744,6 @@ window.DATA = {
        },
        "shows": {
         "2026-12-26": [
-         {
-          "t": "16:50",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/886455#sala"
-         },
-         {
-          "t": "19:25",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/886456#sala"
-         },
          {
           "t": "22:00",
           "hall": "Excelsior",
@@ -950,16 +936,6 @@ window.DATA = {
        "shows": {
         "2026-12-26": [
          {
-          "t": "16:30",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/886721#sala"
-         },
-         {
-          "t": "19:00",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/886694#sala"
-         },
-         {
           "t": "21:30",
           "hall": "Astra",
           "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/886690#sala"
@@ -1121,11 +1097,6 @@ window.DATA = {
        "shows": {
         "2026-12-26": [
          {
-          "t": "17:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-club-kid_2026/886588#sala"
-         },
-         {
           "t": "21:45",
           "hall": "Abadan",
           "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-club-kid_2026/886579#sala"
@@ -1184,13 +1155,6 @@ window.DATA = {
         "audio": "In italiano (doppiato)"
        },
        "shows": {
-        "2026-12-26": [
-         {
-          "t": "19:30",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/club-kid_2026-8e3d4288-ea71-4823-9883-4f5dab8158f5/886568#sala"
-         }
-        ],
         "2026-12-27": [
          {
           "t": "14:40",
@@ -1241,156 +1205,6 @@ window.DATA = {
      ]
     },
     {
-     "id": "la-venere-elettrica",
-     "title": "La venere elettrica",
-     "orig": "la vénus électrique",
-     "dir": "Pierre Salvadori",
-     "cast": "Pio Marmaï, Anaïs Demoustier, Gilles Lellouche",
-     "meta": "Francia · 2026 · 122′ · Commedia, Dramma",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/la-venere-elettrica-la-venus-electrique",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142147/2de196c5-2093-4df2-ad50-1c093f0783de.jpg",
-     "plot": "La storia è ambientata a parigi nei ruggenti anni '20. il protagonista è un pittore rimasto vedovo, antoine, che non riesce più a dipingere dalla morte della moglie e fa…",
-     "age": "n/p",
-     "slots": [
-      {
-       "lang": {
-        "cat": "vo",
-        "audio": "V.O. francese",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2026-12-26": [
-         {
-          "t": "19:20",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/886846#sala"
-         }
-        ],
-        "2026-12-27": [
-         {
-          "t": "19:20",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/886847#sala"
-         }
-        ],
-        "2026-12-28": [
-         {
-          "t": "19:20",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/887456#sala"
-         }
-        ],
-        "2026-12-29": [
-         {
-          "t": "10:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/887457#sala"
-         },
-         {
-          "t": "14:40",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/887458#sala"
-         },
-         {
-          "t": "19:25",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/887459#sala"
-         }
-        ],
-        "2026-12-30": [
-         {
-          "t": "10:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/887460#sala"
-         },
-         {
-          "t": "14:40",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/887461#sala"
-         },
-         {
-          "t": "19:25",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/887462#sala"
-         }
-        ],
-        "2026-12-31": [
-         {
-          "t": "10:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/888073#sala"
-         },
-         {
-          "t": "14:40",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/888074#sala"
-         },
-         {
-          "t": "19:25",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/888075#sala"
-         }
-        ]
-       }
-      },
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano (doppiato)"
-       },
-       "shows": {
-        "2026-12-29": [
-         {
-          "t": "12:20",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/887489#sala"
-         },
-         {
-          "t": "17:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/887490#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/887491#sala"
-         }
-        ],
-        "2026-12-30": [
-         {
-          "t": "12:20",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/887492#sala"
-         },
-         {
-          "t": "17:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/887493#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/887494#sala"
-         }
-        ],
-        "2026-12-31": [
-         {
-          "t": "12:20",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/888071#sala"
-         },
-         {
-          "t": "17:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/888072#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
      "id": "un-talento-per-il-crimine",
      "title": "Un Talento per il Crimine",
      "orig": "a talent for murder",
@@ -1410,13 +1224,6 @@ window.DATA = {
         "sub": "sott. ITA"
        },
        "shows": {
-        "2026-12-26": [
-         {
-          "t": "19:40",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o-_2026/886810#sala"
-         }
-        ],
         "2026-12-27": [
          {
           "t": "10:00",
@@ -1507,11 +1314,6 @@ window.DATA = {
        "shows": {
         "2026-12-26": [
          {
-          "t": "17:20",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/talento-del-crimine_2026/886755#sala"
-         },
-         {
           "t": "21:50",
           "hall": "De amicis",
           "link": "https://anteo.spaziocinema.18tickets.it/film/talento-del-crimine_2026/886780#sala"
@@ -1597,21 +1399,6 @@ window.DATA = {
        "shows": {
         "2026-12-26": [
          {
-          "t": "17:30",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/886441#sala"
-         },
-         {
-          "t": "18:30",
-          "hall": "Nobel",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-f9985810-ee0b-4a22-9c71-90f073f5fc69/885798#sala"
-         },
-         {
-          "t": "19:30",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/886442#sala"
-         },
-         {
           "t": "21:30",
           "hall": "Rubino",
           "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/886634#sala"
@@ -1625,8 +1412,8 @@ window.DATA = {
          },
          {
           "t": "15:00",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/886445#sala"
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/888436#sala"
          },
          {
           "t": "17:00",
@@ -1783,51 +1570,17 @@ window.DATA = {
     },
     {
      "id": "wild-horse-nine",
-     "title": "Wild horse nine",
+     "title": "Wild Horse Nine",
      "orig": null,
-     "dir": "Martin Mc Donagh",
-     "cast": "John Malkovich, Sam Rockwell, Steve Buscemi",
-     "meta": "Regno Unito · 2026 · 116′ · Commedia, Crime, Thriller",
+     "dir": "M. Mcdonagh",
+     "cast": "S. Rockwell, S. Buscemi, P. Posey",
+     "meta": "Regno Unito · 2026 · 116′ · Commedia",
      "genre": null,
-     "url": "https://www.spaziocinema.info/film/wild-horse-nine",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/125680/6fdb4454-17c7-488a-b911-03eceb7bde07.jpg",
-     "plot": "Cile, 1973. chris e lee sono due agenti della cia distaccati in sud america, costretti ad affrontare un complicato viaggio da santiago all'isola di pasqua che metterà a…",
+     "url": "https://www.spaziocinema.info/film/v-o-sott-ita-wild-horse-nine",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/125679/0e0ccc0a-0564-40e0-9e61-7c14a27cffb1.jpg",
+     "plot": "Il film è ambientato alla vigilia del colpo di stato cileno del 1973. due agenti della cia, chris e lee, vengono inviati da santiago all’isola di pasqua. tra segreti,…",
      "age": "10+",
      "slots": [
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano (doppiato)"
-       },
-       "shows": {
-        "2026-12-26": [
-         {
-          "t": "20:30",
-          "hall": "Nobel",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/wild-horse-nine_2026-1bfd9fed-dc88-4c19-8ca6-db71d2f0c0ec/885766#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/wild-horse-nine_2026-9a4c11f3-5920-4421-9817-dd68613d6ff0/886813#sala"
-         }
-        ],
-        "2026-12-27": [
-         {
-          "t": "21:50",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/wild-horse-nine_2026-9a4c11f3-5920-4421-9817-dd68613d6ff0/886814#sala"
-         }
-        ],
-        "2026-12-28": [
-         {
-          "t": "21:50",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/wild-horse-nine_2026-9a4c11f3-5920-4421-9817-dd68613d6ff0/887512#sala"
-         }
-        ]
-       }
-      },
       {
        "lang": {
         "cat": "eng",
@@ -1864,6 +1617,35 @@ window.DATA = {
          }
         ]
        }
+      },
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano (doppiato)"
+       },
+       "shows": {
+        "2026-12-26": [
+         {
+          "t": "21:50",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/wild-horse-nine_2026-9a4c11f3-5920-4421-9817-dd68613d6ff0/886813#sala"
+         }
+        ],
+        "2026-12-27": [
+         {
+          "t": "21:50",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/wild-horse-nine_2026-9a4c11f3-5920-4421-9817-dd68613d6ff0/886814#sala"
+         }
+        ],
+        "2026-12-28": [
+         {
+          "t": "21:50",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/wild-horse-nine_2026-9a4c11f3-5920-4421-9817-dd68613d6ff0/887512#sala"
+         }
+        ]
+       }
       }
      ]
     },
@@ -1887,16 +1669,6 @@ window.DATA = {
        },
        "shows": {
         "2026-12-26": [
-         {
-          "t": "16:55",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/886470#sala"
-         },
-         {
-          "t": "19:20",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/886482#sala"
-         },
          {
           "t": "21:50",
           "hall": "President",
@@ -2068,115 +1840,6 @@ window.DATA = {
      ]
     },
     {
-     "id": "fjord",
-     "title": "Fjord",
-     "orig": null,
-     "dir": "Cristian Mungiu",
-     "cast": "Sebastian Stan, Renate Reinsve, Lisa Carlehed",
-     "meta": "Romania · 2026 · 146′ · Dramma",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/v-o-sott-ita-fjord",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/130629/94df938b-fed5-485f-8e4d-d7ca252925fc.jpg",
-     "plot": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della norvegia per ricominciare una nuova vita. quando la figlia…",
-     "age": "+6",
-     "slots": [
-      {
-       "lang": {
-        "cat": "eng",
-        "audio": "V.O. inglese · norvegese · rumeno",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2026-12-26": [
-         {
-          "t": "16:50",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/886732#sala"
-         }
-        ],
-        "2026-12-27": [
-         {
-          "t": "16:50",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/886733#sala"
-         }
-        ],
-        "2026-12-28": [
-         {
-          "t": "16:50",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/887321#sala"
-         }
-        ],
-        "2026-12-29": [
-         {
-          "t": "16:50",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/887322#sala"
-         }
-        ],
-        "2026-12-30": [
-         {
-          "t": "16:50",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/887323#sala"
-         }
-        ],
-        "2026-12-31": [
-         {
-          "t": "16:50",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/888055#sala"
-         }
-        ]
-       }
-      },
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano (doppiato)"
-       },
-       "shows": {
-        "2026-12-27": [
-         {
-          "t": "14:30",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/886544#sala"
-         }
-        ],
-        "2026-12-28": [
-         {
-          "t": "14:30",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/887318#sala"
-         }
-        ],
-        "2026-12-29": [
-         {
-          "t": "14:30",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/887319#sala"
-         }
-        ],
-        "2026-12-30": [
-         {
-          "t": "14:30",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/887320#sala"
-         }
-        ],
-        "2026-12-31": [
-         {
-          "t": "14:30",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/888054#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
      "id": "bentornati-al-sud",
      "title": "Bentornati al sud",
      "orig": null,
@@ -2197,21 +1860,6 @@ window.DATA = {
        "shows": {
         "2026-12-26": [
          {
-          "t": "15:10",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/886495#sala"
-         },
-         {
-          "t": "17:20",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/886496#sala"
-         },
-         {
-          "t": "19:30",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/886497#sala"
-         },
-         {
           "t": "21:40",
           "hall": "Astoria",
           "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/886498#sala"
@@ -2225,8 +1873,8 @@ window.DATA = {
          },
          {
           "t": "14:40",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-c627fc2c-304c-466b-9b83-244afe642e07/887404#sala"
+          "hall": "Astra",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-c627fc2c-304c-466b-9b83-244afe642e07/888468#sala"
          },
          {
           "t": "17:20",
@@ -2350,6 +1998,108 @@ window.DATA = {
           "t": "21:40",
           "hall": "Astoria",
           "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-8d5cda01-d7ca-4d1c-b5a9-3e3d55788dd7/887942#sala"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "fjord",
+     "title": "Fjord",
+     "orig": null,
+     "dir": "Cristian Mungiu",
+     "cast": "Sebastian Stan, Renate Reinsve, Lisa Carlehed",
+     "meta": "Romania · 2026 · 146′ · Dramma",
+     "genre": null,
+     "url": "https://www.spaziocinema.info/film/fjord",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/126735/f65194d3-b17d-4a2b-9fa7-f13a024822b7.jpg",
+     "plot": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della norvegia per ricominciare una nuova vita. quando la figlia…",
+     "age": "+6",
+     "slots": [
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano (doppiato)"
+       },
+       "shows": {
+        "2026-12-27": [
+         {
+          "t": "14:30",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/886544#sala"
+         }
+        ],
+        "2026-12-28": [
+         {
+          "t": "14:30",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/887318#sala"
+         }
+        ],
+        "2026-12-29": [
+         {
+          "t": "14:30",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/887319#sala"
+         }
+        ],
+        "2026-12-30": [
+         {
+          "t": "14:30",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/887320#sala"
+         }
+        ],
+        "2026-12-31": [
+         {
+          "t": "14:30",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/888054#sala"
+         }
+        ]
+       }
+      },
+      {
+       "lang": {
+        "cat": "eng",
+        "audio": "V.O. inglese · norvegese · rumeno",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2026-12-27": [
+         {
+          "t": "16:50",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/886733#sala"
+         }
+        ],
+        "2026-12-28": [
+         {
+          "t": "16:50",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/887321#sala"
+         }
+        ],
+        "2026-12-29": [
+         {
+          "t": "16:50",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/887322#sala"
+         }
+        ],
+        "2026-12-30": [
+         {
+          "t": "16:50",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/887323#sala"
+         }
+        ],
+        "2026-12-31": [
+         {
+          "t": "16:50",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/888055#sala"
          }
         ]
        }
@@ -2504,6 +2254,149 @@ window.DATA = {
           "t": "12:35",
           "hall": "Obraz",
           "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/888053#sala"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "la-venere-elettrica",
+     "title": "La venere elettrica",
+     "orig": "la vénus électrique",
+     "dir": "Pierre Salvadori",
+     "cast": "Pio Marmaï, Anaïs Demoustier, Gilles Lellouche",
+     "meta": "Francia · 2026 · 122′ · Commedia, Dramma",
+     "genre": null,
+     "url": "https://www.spaziocinema.info/film/la-venere-elettrica-la-venus-electrique",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142147/2de196c5-2093-4df2-ad50-1c093f0783de.jpg",
+     "plot": "La storia è ambientata a parigi nei ruggenti anni '20. il protagonista è un pittore rimasto vedovo, antoine, che non riesce più a dipingere dalla morte della moglie e fa…",
+     "age": "n/p",
+     "slots": [
+      {
+       "lang": {
+        "cat": "vo",
+        "audio": "V.O. francese",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2026-12-27": [
+         {
+          "t": "19:20",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/886847#sala"
+         }
+        ],
+        "2026-12-28": [
+         {
+          "t": "19:20",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/887456#sala"
+         }
+        ],
+        "2026-12-29": [
+         {
+          "t": "10:00",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/887457#sala"
+         },
+         {
+          "t": "14:40",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/887458#sala"
+         },
+         {
+          "t": "19:25",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/887459#sala"
+         }
+        ],
+        "2026-12-30": [
+         {
+          "t": "10:00",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/887460#sala"
+         },
+         {
+          "t": "14:40",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/887461#sala"
+         },
+         {
+          "t": "19:25",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/887462#sala"
+         }
+        ],
+        "2026-12-31": [
+         {
+          "t": "10:00",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/888073#sala"
+         },
+         {
+          "t": "14:40",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/888074#sala"
+         },
+         {
+          "t": "19:25",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/888075#sala"
+         }
+        ]
+       }
+      },
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano (doppiato)"
+       },
+       "shows": {
+        "2026-12-29": [
+         {
+          "t": "12:20",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/887489#sala"
+         },
+         {
+          "t": "17:00",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/887490#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/887491#sala"
+         }
+        ],
+        "2026-12-30": [
+         {
+          "t": "12:20",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/887492#sala"
+         },
+         {
+          "t": "17:00",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/887493#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/887494#sala"
+         }
+        ],
+        "2026-12-31": [
+         {
+          "t": "12:20",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/888071#sala"
+         },
+         {
+          "t": "17:00",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/888072#sala"
          }
         ]
        }
@@ -2883,6 +2776,14 @@ window.DATA = {
         "2026-12-28": [
          "14:30",
          "18:00"
+        ],
+        "2026-12-29": [
+         "14:30",
+         "18:00"
+        ],
+        "2026-12-30": [
+         "14:30",
+         "18:00"
         ]
        },
        "anteprima": null
@@ -2901,6 +2802,12 @@ window.DATA = {
          "21:30"
         ],
         "2026-12-28": [
+         "21:30"
+        ],
+        "2026-12-29": [
+         "21:30"
+        ],
+        "2026-12-30": [
          "21:30"
         ]
        },
@@ -2940,6 +2847,18 @@ window.DATA = {
          "17:00",
          "19:00",
          "21:40"
+        ],
+        "2026-12-29": [
+         "14:40",
+         "17:00",
+         "19:00",
+         "21:40"
+        ],
+        "2026-12-30": [
+         "14:40",
+         "17:00",
+         "19:00",
+         "21:40"
         ]
        },
        "anteprima": null
@@ -2973,6 +2892,14 @@ window.DATA = {
         "2026-12-28": [
          "15:00",
          "16:35"
+        ],
+        "2026-12-29": [
+         "15:00",
+         "16:35"
+        ],
+        "2026-12-30": [
+         "15:00",
+         "16:35"
         ]
        },
        "anteprima": null
@@ -2990,6 +2917,12 @@ window.DATA = {
          "21:15"
         ],
         "2026-12-28": [
+         "21:00"
+        ],
+        "2026-12-29": [
+         "21:00"
+        ],
+        "2026-12-30": [
          "21:00"
         ]
        },
@@ -3030,6 +2963,18 @@ window.DATA = {
          "17:20",
          "19:25",
          "21:30"
+        ],
+        "2026-12-29": [
+         "14:30",
+         "17:20",
+         "19:25",
+         "21:30"
+        ],
+        "2026-12-30": [
+         "14:30",
+         "17:20",
+         "19:25",
+         "21:30"
         ]
        },
        "anteprima": null
@@ -3063,6 +3008,16 @@ window.DATA = {
          "21:40"
         ],
         "2026-12-28": [
+         "14:40",
+         "16:40",
+         "21:40"
+        ],
+        "2026-12-29": [
+         "14:40",
+         "16:40",
+         "21:40"
+        ],
+        "2026-12-30": [
          "14:40",
          "16:40",
          "21:40"
@@ -3100,6 +3055,18 @@ window.DATA = {
          "21:40"
         ],
         "2026-12-28": [
+         "14:40",
+         "17:10",
+         "19:35",
+         "21:40"
+        ],
+        "2026-12-29": [
+         "14:40",
+         "17:10",
+         "19:35",
+         "21:40"
+        ],
+        "2026-12-30": [
          "14:40",
          "17:10",
          "19:35",
@@ -3145,7 +3112,5 @@ window.DATA = {
    ]
   }
  ],
- "errors": [
-  "beltrade: fetch failed https://bandhi.it/bah/beltrade/wp-content/uploads/sites/2/beltrade.ics: HTTP Error 403: Forbidden"
- ]
+ "errors": null
 };
