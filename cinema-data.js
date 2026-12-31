@@ -1,5 +1,5 @@
 window.DATA = {
- "updated": "31/12/2026 16:13",
+ "updated": "31/12/2026 22:50",
  "updatedLong": "giovedì 31 dicembre 2026",
  "today": "2026-12-31",
  "days": [
@@ -61,102 +61,6 @@ window.DATA = {
    "keepVisible": false,
    "noDayText": "Nessuno spettacolo in questo giorno.",
    "films": [
-    {
-     "id": "wild-horse-nine",
-     "title": "WILD HORSE NINE",
-     "dir": "Martin McDonagh",
-     "cast": "John Malkovich, Sam Rockwell e Steve Buscemi",
-     "meta": "Regno Unito · Stati Uniti · Cile · 2026 · 101′",
-     "genre": null,
-     "url": "https://bandhi.it/bah/beltrade/production/wild-horse-nine/",
-     "poster": null,
-     "slots": [
-      {
-       "lang": {
-        "cat": "eng",
-        "audio": "V.O. inglese",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2026-12-31": [
-         "17:40"
-        ],
-        "2027-01-02": [
-         "12:10"
-        ]
-       },
-       "tbd": []
-      }
-     ]
-    },
-    {
-     "id": "the-debut-la-grande-occasione",
-     "title": "THE DEBUT – LA GRANDE OCCASIONE",
-     "dir": "Jesse Eisenberg",
-     "cast": "Julianne Moore, Paul Giamatti, Halle Bailey, Jesse Eisenberg, Bernadette Peters",
-     "meta": "Stati Uniti · 2026 · 106′",
-     "genre": null,
-     "url": "https://bandhi.it/bah/beltrade/production/the-debut/",
-     "poster": null,
-     "slots": [
-      {
-       "lang": {
-        "cat": "eng",
-        "audio": "V.O. inglese",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2026-12-31": [
-         "19:50"
-        ],
-        "2027-01-01": [
-         "18:20"
-        ],
-        "2027-01-02": [
-         "20:00"
-        ],
-        "2027-01-03": [
-         "21:40"
-        ],
-        "2027-01-04": [
-         "19:40"
-        ],
-        "2027-01-05": [
-         "13:10"
-        ],
-        "2027-01-06": [
-         "15:00"
-        ]
-       },
-       "tbd": []
-      }
-     ]
-    },
-    {
-     "id": "quando-la-moglie-e-in-vacanza",
-     "title": "QUANDO LA MOGLIE È IN VACANZA",
-     "dir": "Billy Wilder",
-     "cast": "Marilyn Monroe, Tom Ewell, Evelyn Keyes",
-     "meta": "Stati Uniti · 1955 · 105′",
-     "genre": null,
-     "url": "https://bandhi.it/bah/beltrade/production/quando-la-moglie-e-in-vacanza/",
-     "poster": null,
-     "slots": [
-      {
-       "lang": {
-        "cat": "eng",
-        "audio": "V.O. inglese",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2026-12-31": [
-         "21:50"
-        ]
-       },
-       "tbd": []
-      }
-     ]
-    },
     {
      "id": "brindisi-di-capodanno",
      "title": "brindisi di capodanno",
@@ -318,6 +222,46 @@ window.DATA = {
      ]
     },
     {
+     "id": "the-debut-la-grande-occasione",
+     "title": "THE DEBUT – LA GRANDE OCCASIONE",
+     "dir": "Jesse Eisenberg",
+     "cast": "Julianne Moore, Paul Giamatti, Halle Bailey, Jesse Eisenberg, Bernadette Peters",
+     "meta": "Stati Uniti · 2026 · 106′",
+     "genre": null,
+     "url": "https://bandhi.it/bah/beltrade/production/the-debut/",
+     "poster": null,
+     "slots": [
+      {
+       "lang": {
+        "cat": "eng",
+        "audio": "V.O. inglese",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2027-01-01": [
+         "18:20"
+        ],
+        "2027-01-02": [
+         "20:00"
+        ],
+        "2027-01-03": [
+         "21:40"
+        ],
+        "2027-01-04": [
+         "19:40"
+        ],
+        "2027-01-05": [
+         "13:10"
+        ],
+        "2027-01-06": [
+         "15:00"
+        ]
+       },
+       "tbd": []
+      }
+     ]
+    },
+    {
      "id": "club-kid",
      "title": "CLUB KID",
      "dir": "Jordan Firstman",
@@ -345,6 +289,31 @@ window.DATA = {
         ],
         "2027-01-05": [
          "22:00"
+        ]
+       },
+       "tbd": []
+      }
+     ]
+    },
+    {
+     "id": "wild-horse-nine",
+     "title": "WILD HORSE NINE",
+     "dir": "Martin McDonagh",
+     "cast": "John Malkovich, Sam Rockwell e Steve Buscemi",
+     "meta": "Regno Unito · Stati Uniti · Cile · 2026 · 101′",
+     "genre": null,
+     "url": "https://bandhi.it/bah/beltrade/production/wild-horse-nine/",
+     "poster": null,
+     "slots": [
+      {
+       "lang": {
+        "cat": "eng",
+        "audio": "V.O. inglese",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2027-01-02": [
+         "12:10"
         ]
        },
        "tbd": []
@@ -508,1947 +477,6 @@ window.DATA = {
    "noDayText": "Nessuno spettacolo in questo giorno.",
    "cineNote": "In questa pagina solo gli spettacoli della sede di Piazza XXV Aprile (per CityLife, Ariosto e le altre sale del circuito Anteo vedi il sito). Clicca un orario per comprare il biglietto di quello spettacolo.",
    "films": [
-    {
-     "id": "i-swear-e-piu-forte-di-me",
-     "title": "I swear – È piÚ forte di me",
-     "orig": null,
-     "dir": "Kirk Jones",
-     "cast": "Robert Aramayo, Maxine Peake, Peter Mullan",
-     "meta": "Regno Unito · 2026 · 120′ · Dramma, Storia",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/i-swear-2013-e-piu-forte-di-me",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/129871/727e783a-4ad9-403d-809f-1ec1ea112dc5.jpg",
-     "plot": "A quindici anni, john davidson riceve una diagnosi di sindrome di tourette. sfidando ogni difficoltà, affronta un'adolescenza complicata e il passaggio all'età adulta,…",
-     "age": "+10",
-     "slots": [
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano (doppiato)"
-       },
-       "shows": {
-        "2026-12-31": [
-         {
-          "t": "17:00",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/888057#sala"
-         }
-        ],
-        "2027-01-01": [
-         {
-          "t": "12:20",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/889693#sala"
-         },
-         {
-          "t": "17:00",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/889694#sala"
-         }
-        ],
-        "2027-01-02": [
-         {
-          "t": "12:20",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/889825#sala"
-         },
-         {
-          "t": "17:00",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/889826#sala"
-         },
-         {
-          "t": "18:30",
-          "hall": "Nobel",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026-488be55c-c147-46ff-925c-08205e5c6d09/890106#sala"
-         }
-        ],
-        "2027-01-03": [
-         {
-          "t": "12:20",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/889889#sala"
-         },
-         {
-          "t": "17:00",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/889890#sala"
-         },
-         {
-          "t": "21:40",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/889891#sala"
-         }
-        ],
-        "2027-01-04": [
-         {
-          "t": "12:20",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/890255#sala"
-         },
-         {
-          "t": "17:00",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/890256#sala"
-         },
-         {
-          "t": "21:40",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/890257#sala"
-         }
-        ],
-        "2027-01-05": [
-         {
-          "t": "14:50",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/890260#sala"
-         },
-         {
-          "t": "19:30",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/890261#sala"
-         }
-        ],
-        "2027-01-06": [
-         {
-          "t": "14:50",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/890263#sala"
-         },
-         {
-          "t": "19:30",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/890264#sala"
-         }
-        ]
-       }
-      },
-      {
-       "lang": {
-        "cat": "eng",
-        "audio": "V.O. inglese",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2026-12-31": [
-         {
-          "t": "19:20",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/888060#sala"
-         }
-        ],
-        "2027-01-01": [
-         {
-          "t": "14:40",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/889696#sala"
-         },
-         {
-          "t": "19:20",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/889697#sala"
-         }
-        ],
-        "2027-01-02": [
-         {
-          "t": "10:00",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/889822#sala"
-         },
-         {
-          "t": "14:40",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/889823#sala"
-         },
-         {
-          "t": "19:20",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/889824#sala"
-         }
-        ],
-        "2027-01-03": [
-         {
-          "t": "10:00",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/889892#sala"
-         },
-         {
-          "t": "14:40",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/889893#sala"
-         },
-         {
-          "t": "19:20",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/889894#sala"
-         }
-        ],
-        "2027-01-04": [
-         {
-          "t": "10:00",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/890270#sala"
-         },
-         {
-          "t": "14:40",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/890271#sala"
-         },
-         {
-          "t": "19:20",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/890272#sala"
-         }
-        ],
-        "2027-01-05": [
-         {
-          "t": "12:30",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/890275#sala"
-         },
-         {
-          "t": "17:10",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/890276#sala"
-         }
-        ],
-        "2027-01-06": [
-         {
-          "t": "12:30",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/890277#sala"
-         },
-         {
-          "t": "17:10",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/890278#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "id": "nella-gioia-e-nel-dolore",
-     "title": "Nella gioia e nel dolore",
-     "orig": null,
-     "dir": "Ferzan özpetek",
-     "cast": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero",
-     "meta": "Italia · 2026 · 136′ · Dramma",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/nella-gioia-e-nel-dolore",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/140331/fb49c0fa-ddb5-4763-b109-4652c853a69c.jpg",
-     "plot": "Adriana parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio…",
-     "age": "6+",
-     "slots": [
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano"
-       },
-       "shows": {
-        "2026-12-31": [
-         {
-          "t": "16:20",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/888044#sala"
-         },
-         {
-          "t": "19:00",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/888045#sala"
-         },
-         {
-          "t": "21:40",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-5472ca98-8cf0-4acb-b3a5-260189178f6f/887907#sala"
-         },
-         {
-          "t": "21:45",
-          "hall": "Nobel",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-2829c6fd-45bc-4266-a851-f88c5e127cd6/888086#sala"
-         }
-        ],
-        "2027-01-01": [
-         {
-          "t": "12:20",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889679#sala"
-         },
-         {
-          "t": "14:40",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889677#sala"
-         },
-         {
-          "t": "17:00",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889680#sala"
-         },
-         {
-          "t": "19:10",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889678#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889686#sala"
-         }
-        ],
-        "2027-01-02": [
-         {
-          "t": "12:00",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889793#sala"
-         },
-         {
-          "t": "14:40",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889795#sala"
-         },
-         {
-          "t": "16:45",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889794#sala"
-         },
-         {
-          "t": "19:10",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889796#sala"
-         },
-         {
-          "t": "21:00",
-          "hall": "Nobel",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-7eddf3aa-6a3e-4281-91e0-f5816d8f6666/890020#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889797#sala"
-         }
-        ],
-        "2027-01-03": [
-         {
-          "t": "12:20",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889856#sala"
-         },
-         {
-          "t": "14:40",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889858#sala"
-         },
-         {
-          "t": "17:00",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889857#sala"
-         },
-         {
-          "t": "19:10",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889859#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889860#sala"
-         }
-        ],
-        "2027-01-04": [
-         {
-          "t": "12:20",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890142#sala"
-         },
-         {
-          "t": "14:40",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890144#sala"
-         },
-         {
-          "t": "17:00",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890143#sala"
-         },
-         {
-          "t": "19:10",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890145#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890146#sala"
-         }
-        ],
-        "2027-01-05": [
-         {
-          "t": "14:50",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890290#sala"
-         },
-         {
-          "t": "16:40",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890151#sala"
-         },
-         {
-          "t": "19:15",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890152#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890147#sala"
-         }
-        ],
-        "2027-01-06": [
-         {
-          "t": "14:50",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890291#sala"
-         },
-         {
-          "t": "16:40",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890149#sala"
-         },
-         {
-          "t": "19:15",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890150#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890148#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "id": "dune-parte-tre",
-     "title": "Dune - Parte Tre",
-     "orig": null,
-     "dir": "D. Villeneuve",
-     "cast": "T. Chalamet, Zendaya, J. Momoa",
-     "meta": "Stati Uniti · 2026 · 140′ · Fantascienza",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/v-o-sott-ita-dune-parte-tre",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/137527/af008c86-8b69-42cf-ad18-8e78f07ad1bf.jpg",
-     "plot": "Ambientato quasi due decenni dopo che paul atreides ha preso il controllo dell’impero. ora un imperatore spietato, paul deve affrontare le conseguenze del suo regno…",
-     "age": "n/p",
-     "slots": [
-      {
-       "lang": {
-        "cat": "eng",
-        "audio": "V.O. inglese",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2026-12-31": [
-         {
-          "t": "19:00",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/888082#sala"
-         },
-         {
-          "t": "21:30",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-dune-parte-tre_2026-17625e71-3b4d-4bf5-aa7e-2d86275e1e1b/887940#sala"
-         }
-        ],
-        "2027-01-01": [
-         {
-          "t": "12:10",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/889673#sala"
-         },
-         {
-          "t": "16:50",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890896#sala"
-         },
-         {
-          "t": "19:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/889676#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/889675#sala"
-         }
-        ],
-        "2027-01-02": [
-         {
-          "t": "10:00",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/889804#sala"
-         },
-         {
-          "t": "12:10",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/889802#sala"
-         },
-         {
-          "t": "16:50",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890897#sala"
-         },
-         {
-          "t": "19:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/889806#sala"
-         },
-         {
-          "t": "21:30",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/889803#sala"
-         }
-        ],
-        "2027-01-03": [
-         {
-          "t": "10:00",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/889870#sala"
-         },
-         {
-          "t": "12:10",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/889868#sala"
-         },
-         {
-          "t": "16:50",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890898#sala"
-         },
-         {
-          "t": "19:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/889872#sala"
-         },
-         {
-          "t": "21:30",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/889869#sala"
-         }
-        ],
-        "2027-01-04": [
-         {
-          "t": "10:00",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890180#sala"
-         },
-         {
-          "t": "12:10",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890171#sala"
-         },
-         {
-          "t": "16:50",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890899#sala"
-         },
-         {
-          "t": "19:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890179#sala"
-         },
-         {
-          "t": "21:30",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890172#sala"
-         }
-        ],
-        "2027-01-05": [
-         {
-          "t": "12:10",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890173#sala"
-         },
-         {
-          "t": "19:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890178#sala"
-         },
-         {
-          "t": "21:30",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890174#sala"
-         }
-        ],
-        "2027-01-06": [
-         {
-          "t": "12:10",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890175#sala"
-         },
-         {
-          "t": "19:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890177#sala"
-         },
-         {
-          "t": "21:30",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890176#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "id": "club-kid",
-     "title": "Club kid",
-     "orig": null,
-     "dir": "Jordan Firstman",
-     "cast": "Jordan Firstman, Reggie Absolom, Cara Delevingne",
-     "meta": "Stati Uniti · 2026 · 126′ · Commedia, Dramma",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/club-kid",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/135909/5c5b133d-a9ab-4931-9e2c-e7cf2952fc98.jpg",
-     "plot": "Per peter green, promoter trentenne di travolgenti serate nella scena dei club newyorkesi, la festa non finisce mai. ogni notte si confonde con la successiva e le…",
-     "age": "+14",
-     "slots": [
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano (doppiato)"
-       },
-       "shows": {
-        "2026-12-31": [
-         {
-          "t": "19:30",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/club-kid_2026-8e3d4288-ea71-4823-9883-4f5dab8158f5/888063#sala"
-         }
-        ],
-        "2027-01-02": [
-         {
-          "t": "10:00",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/club-kid_2026-8e3d4288-ea71-4823-9883-4f5dab8158f5/890930#sala"
-         }
-        ],
-        "2027-01-03": [
-         {
-          "t": "10:00",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/club-kid_2026-8e3d4288-ea71-4823-9883-4f5dab8158f5/890931#sala"
-         }
-        ],
-        "2027-01-04": [
-         {
-          "t": "10:00",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/club-kid_2026-8e3d4288-ea71-4823-9883-4f5dab8158f5/890932#sala"
-         }
-        ],
-        "2027-01-05": [
-         {
-          "t": "10:30",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/club-kid_2026-8e3d4288-ea71-4823-9883-4f5dab8158f5/891046#sala"
-         }
-        ],
-        "2027-01-06": [
-         {
-          "t": "12:50",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/club-kid_2026-8e3d4288-ea71-4823-9883-4f5dab8158f5/891045#sala"
-         }
-        ]
-       }
-      },
-      {
-       "lang": {
-        "cat": "eng",
-        "audio": "V.O. inglese",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2026-12-31": [
-         {
-          "t": "21:50",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-club-kid_2026-2b1ffd3b-4275-4949-9496-5023cb9f0d57/887943#sala"
-         }
-        ],
-        "2027-01-01": [
-         {
-          "t": "17:10",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-club-kid_2026/889704#sala"
-         }
-        ],
-        "2027-01-02": [
-         {
-          "t": "17:10",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-club-kid_2026/889848#sala"
-         }
-        ],
-        "2027-01-03": [
-         {
-          "t": "17:10",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-club-kid_2026/889849#sala"
-         }
-        ],
-        "2027-01-04": [
-         {
-          "t": "17:10",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-club-kid_2026/890363#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "id": "la-venere-elettrica",
-     "title": "La venere elettrica",
-     "orig": "la vénus électrique",
-     "dir": "Pierre Salvadori",
-     "cast": "Pio Marmaï, Anaïs Demoustier, Gilles Lellouche",
-     "meta": "Francia · 2026 · 122′ · Commedia, Dramma",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/la-venere-elettrica-la-venus-electrique",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142147/2de196c5-2093-4df2-ad50-1c093f0783de.jpg",
-     "plot": "La storia è ambientata a parigi nei ruggenti anni '20. il protagonista è un pittore rimasto vedovo, antoine, che non riesce più a dipingere dalla morte della moglie e fa…",
-     "age": "n/p",
-     "slots": [
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano (doppiato)"
-       },
-       "shows": {
-        "2026-12-31": [
-         {
-          "t": "17:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/888072#sala"
-         }
-        ],
-        "2027-01-01": [
-         {
-          "t": "19:30",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/889714#sala"
-         }
-        ],
-        "2027-01-02": [
-         {
-          "t": "10:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/889834#sala"
-         },
-         {
-          "t": "19:30",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/889835#sala"
-         }
-        ],
-        "2027-01-03": [
-         {
-          "t": "10:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/889837#sala"
-         },
-         {
-          "t": "19:30",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/889836#sala"
-         }
-        ],
-        "2027-01-04": [
-         {
-          "t": "10:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/890353#sala"
-         },
-         {
-          "t": "19:30",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/890352#sala"
-         }
-        ],
-        "2027-01-05": [
-         {
-          "t": "10:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/890357#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/890354#sala"
-         }
-        ],
-        "2027-01-06": [
-         {
-          "t": "10:00",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/890356#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/890355#sala"
-         }
-        ]
-       }
-      },
-      {
-       "lang": {
-        "cat": "vo",
-        "audio": "V.O. francese",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2026-12-31": [
-         {
-          "t": "19:25",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/888075#sala"
-         }
-        ],
-        "2027-01-01": [
-         {
-          "t": "14:30",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/889712#sala"
-         }
-        ],
-        "2027-01-02": [
-         {
-          "t": "14:30",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/889838#sala"
-         }
-        ],
-        "2027-01-03": [
-         {
-          "t": "14:30",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/889839#sala"
-         }
-        ],
-        "2027-01-04": [
-         {
-          "t": "14:30",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/890349#sala"
-         }
-        ],
-        "2027-01-05": [
-         {
-          "t": "14:30",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/890350#sala"
-         }
-        ],
-        "2027-01-06": [
-         {
-          "t": "14:30",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/890351#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "id": "un-talento-per-il-crimine",
-     "title": "Un talento per il crimine",
-     "orig": "a talent for murder",
-     "dir": "Anton Corbijn",
-     "cast": "Helen Mirren, Alden Ehrenreich, Olivia Cooke",
-     "meta": "Stati Uniti · 2026 · 106′ · Crime, Dramma, Thriller",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/un-talento-per-il-crimine-a-talent-for-murder",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/140364/1de18009-2bdc-43a8-bcd1-15edb342d4a7.jpg",
-     "plot": "Un ambizioso giovane agente letterario di new york viene inviato in svizzera per convincere la famosa scrittrice patricia highsmith a scrivere un ultimo capitolo…",
-     "age": "n/p",
-     "slots": [
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano (doppiato)"
-       },
-       "shows": {
-        "2026-12-31": [
-         {
-          "t": "17:20",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/talento-del-crimine_2026/888065#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026-33ee87cf-7429-4852-89f4-9038b296915b/887974#sala"
-         }
-        ],
-        "2027-01-01": [
-         {
-          "t": "15:00",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/talento-del-crimine_2026/889702#sala"
-         }
-        ],
-        "2027-01-02": [
-         {
-          "t": "10:00",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/talento-del-crimine_2026/889840#sala"
-         },
-         {
-          "t": "15:00",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/talento-del-crimine_2026/889841#sala"
-         }
-        ],
-        "2027-01-03": [
-         {
-          "t": "10:00",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/talento-del-crimine_2026/889842#sala"
-         },
-         {
-          "t": "15:00",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/talento-del-crimine_2026/889843#sala"
-         }
-        ],
-        "2027-01-04": [
-         {
-          "t": "10:00",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/talento-del-crimine_2026/890283#sala"
-         },
-         {
-          "t": "15:00",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/talento-del-crimine_2026/890284#sala"
-         }
-        ],
-        "2027-01-05": [
-         {
-          "t": "10:00",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/talento-del-crimine_2026/890285#sala"
-         },
-         {
-          "t": "12:50",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/talento-del-crimine_2026/891044#sala"
-         }
-        ],
-        "2027-01-06": [
-         {
-          "t": "10:00",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/talento-del-crimine_2026/890286#sala"
-         }
-        ]
-       }
-      },
-      {
-       "lang": {
-        "cat": "eng",
-        "audio": "V.O. inglese",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2027-01-01": [
-         {
-          "t": "21:50",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o-_2026/889709#sala"
-         }
-        ],
-        "2027-01-02": [
-         {
-          "t": "21:50",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o-_2026/889844#sala"
-         }
-        ],
-        "2027-01-03": [
-         {
-          "t": "21:50",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o-_2026/889845#sala"
-         }
-        ],
-        "2027-01-04": [
-         {
-          "t": "21:50",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o-_2026/890267#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "id": "salute",
-     "title": "Salute!",
-     "orig": null,
-     "dir": "Riccardo Milani",
-     "cast": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni",
-     "meta": "Italia · 2026 · 96′ · Commedia",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/salute",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/141651/a40496ad-062c-4fa0-8b5b-bf82f87b23bd.jpg",
-     "plot": "Un chirurgo estetico che passa più tempo sui social che in corsia. una primaria che si fa in quattro per i suoi pazienti e non molla mai. un incidente con un camion che…",
-     "age": "n/p",
-     "slots": [
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano"
-       },
-       "shows": {
-        "2026-12-31": [
-         {
-          "t": "17:30",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/888042#sala"
-         },
-         {
-          "t": "19:30",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/888043#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-d432d609-f739-4cae-9d73-2d899f053815/887941#sala"
-         }
-        ],
-        "2027-01-01": [
-         {
-          "t": "12:45",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889670#sala"
-         },
-         {
-          "t": "15:00",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889668#sala"
-         },
-         {
-          "t": "17:15",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889671#sala"
-         },
-         {
-          "t": "19:40",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889669#sala"
-         },
-         {
-          "t": "21:40",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889672#sala"
-         }
-        ],
-        "2027-01-02": [
-         {
-          "t": "10:00",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889788#sala"
-         },
-         {
-          "t": "12:45",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889791#sala"
-         },
-         {
-          "t": "14:50",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889789#sala"
-         },
-         {
-          "t": "17:15",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889801#sala"
-         },
-         {
-          "t": "19:20",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889790#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889792#sala"
-         }
-        ],
-        "2027-01-03": [
-         {
-          "t": "10:30",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889850#sala"
-         },
-         {
-          "t": "12:45",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889853#sala"
-         },
-         {
-          "t": "13:00",
-          "hall": "Nobel",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-f9985810-ee0b-4a22-9c71-90f073f5fc69/890074#sala"
-         },
-         {
-          "t": "15:00",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889851#sala"
-         },
-         {
-          "t": "17:15",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889854#sala"
-         },
-         {
-          "t": "19:40",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889852#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889855#sala"
-         }
-        ],
-        "2027-01-04": [
-         {
-          "t": "10:30",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890128#sala"
-         },
-         {
-          "t": "12:45",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890133#sala"
-         },
-         {
-          "t": "15:00",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890129#sala"
-         },
-         {
-          "t": "17:15",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890134#sala"
-         },
-         {
-          "t": "19:40",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890130#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890141#sala"
-         }
-        ],
-        "2027-01-05": [
-         {
-          "t": "10:30",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-592eaaac-1ad7-4893-a46f-1e28941791cc/890070#sala"
-         },
-         {
-          "t": "12:45",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890135#sala"
-         },
-         {
-          "t": "15:00",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890131#sala"
-         },
-         {
-          "t": "17:15",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890136#sala"
-         },
-         {
-          "t": "19:40",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890132#sala"
-         }
-        ],
-        "2027-01-06": [
-         {
-          "t": "10:30",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890138#sala"
-         },
-         {
-          "t": "15:00",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890139#sala"
-         },
-         {
-          "t": "17:15",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890137#sala"
-         },
-         {
-          "t": "19:40",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890140#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "id": "la-bola-negra",
-     "title": "La bola negra",
-     "orig": null,
-     "dir": null,
-     "cast": "Penélope Cruz, Glenn Close, Javier Ambrossi",
-     "meta": "Spagna · 2026 · 153′ · Documentario",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/la-bola-negra",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/143136/2855bb6e-9a26-4b90-8a3a-65aaa346d800.jpg",
-     "plot": "La bola negra racconta la storia di tre uomini le cui vite sono intimamente legate dal desiderio, dal dolore e dall’eredità, attraverso tre epoche diverse: il 1932, il…",
-     "age": "n/p",
-     "slots": [
-      {
-       "lang": {
-        "cat": "vo",
-        "audio": "V.O. spagnolo",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2026-12-31": [
-         {
-          "t": "21:35",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-bola-negra_2026-22120fb1-da0d-4b4b-a5e3-3fedb1e11aed/887975#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "id": "rocky-sono-io",
-     "title": "Rocky sono io",
-     "orig": null,
-     "dir": "Peter Farrelly",
-     "cast": "Anthony Ippolito, Anna Sophia Robb, P.J. Byrne",
-     "meta": "Stati Uniti · 2026 · 128′ · Dramma, Storia",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/rocky-sono-io",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142278/1a357ace-805e-4c87-be58-99050def2d07.jpg",
-     "plot": "La vera e appassionante storia di un attore sconosciuto, sylvester stallone, convinto di non essere destinato solo a scrivere rocky, ma a interpretare rocky balboa. dopo…",
-     "age": "n/p",
-     "slots": [
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano (doppiato)"
-       },
-       "shows": {
-        "2026-12-31": [
-         {
-          "t": "19:00",
-          "hall": "Nobel",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026-3088fc01-b37f-4189-902c-a205282aa679/888087#sala"
-         },
-         {
-          "t": "19:10",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/888083#sala"
-         }
-        ],
-        "2027-01-01": [
-         {
-          "t": "14:30",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889690#sala"
-         },
-         {
-          "t": "19:25",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889691#sala"
-         }
-        ],
-        "2027-01-02": [
-         {
-          "t": "10:00",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889812#sala"
-         },
-         {
-          "t": "14:30",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889813#sala"
-         },
-         {
-          "t": "19:25",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889814#sala"
-         }
-        ],
-        "2027-01-03": [
-         {
-          "t": "10:00",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889875#sala"
-         },
-         {
-          "t": "14:30",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889876#sala"
-         },
-         {
-          "t": "19:25",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889877#sala"
-         }
-        ],
-        "2027-01-04": [
-         {
-          "t": "10:00",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/890222#sala"
-         },
-         {
-          "t": "14:30",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/890223#sala"
-         },
-         {
-          "t": "19:25",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/890224#sala"
-         }
-        ],
-        "2027-01-05": [
-         {
-          "t": "14:30",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/891143#sala"
-         },
-         {
-          "t": "19:25",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/891144#sala"
-         }
-        ],
-        "2027-01-06": [
-         {
-          "t": "14:30",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/890229#sala"
-         },
-         {
-          "t": "19:25",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/890230#sala"
-         }
-        ]
-       }
-      },
-      {
-       "lang": {
-        "cat": "eng",
-        "audio": "V.O. inglese",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2026-12-31": [
-         {
-          "t": "16:40",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/888085#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026-5cfbc9c8-0683-45e2-8ed5-ca3038ff9108/887976#sala"
-         }
-        ],
-        "2027-01-01": [
-         {
-          "t": "17:00",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/889692#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/889699#sala"
-         }
-        ],
-        "2027-01-02": [
-         {
-          "t": "17:00",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/889811#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/889810#sala"
-         }
-        ],
-        "2027-01-03": [
-         {
-          "t": "17:00",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/889874#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/889873#sala"
-         }
-        ],
-        "2027-01-04": [
-         {
-          "t": "17:00",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/890198#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/890193#sala"
-         }
-        ],
-        "2027-01-05": [
-         {
-          "t": "10:00",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/891141#sala"
-         },
-         {
-          "t": "17:00",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/891142#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/890194#sala"
-         }
-        ],
-        "2027-01-06": [
-         {
-          "t": "10:00",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/890233#sala"
-         },
-         {
-          "t": "17:00",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/890196#sala"
-         },
-         {
-          "t": "20:45",
-          "hall": "Nobel",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026-41689366-f06a-41b8-a805-fce880ed28d3/890123#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/890195#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "id": "succedera-questa-notte",
-     "title": "Succedera' questa notte",
-     "orig": null,
-     "dir": "Nanni Moretti",
-     "cast": "Louis Garrel, Jasmine Trinca, Angela Finocchiaro",
-     "meta": "Italia · 2026 · 103′ · Commedia, Dramma, Romance",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/succedera-questa-notte",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/136173/9ba59e09-2dbb-4935-ab32-5d7215db947a.jpg",
-     "plot": "A oslo, thea e matteo attendono la nascita del loro bambino. nel frattempo, a mumbai, carlo chiede a greta di sposarlo in pubblico. sette anni dopo, a roma, matteo sta…",
-     "age": "6+",
-     "slots": [
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano"
-       },
-       "shows": {
-        "2026-12-31": [
-         {
-          "t": "16:55",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/888051#sala"
-         },
-         {
-          "t": "19:40",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/888052#sala"
-         },
-         {
-          "t": "21:40",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-da9198b8-6159-4919-a016-93412730cca3/887973#sala"
-         }
-        ],
-        "2027-01-01": [
-         {
-          "t": "14:40",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890882#sala"
-         },
-         {
-          "t": "16:50",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/889681#sala"
-         },
-         {
-          "t": "19:40",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890883#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890884#sala"
-         }
-        ],
-        "2027-01-02": [
-         {
-          "t": "14:40",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890885#sala"
-         },
-         {
-          "t": "16:50",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/889830#sala"
-         },
-         {
-          "t": "19:40",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890886#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890887#sala"
-         }
-        ],
-        "2027-01-03": [
-         {
-          "t": "14:40",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890888#sala"
-         },
-         {
-          "t": "16:50",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/889878#sala"
-         },
-         {
-          "t": "19:40",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890889#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890890#sala"
-         }
-        ],
-        "2027-01-04": [
-         {
-          "t": "14:40",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890891#sala"
-         },
-         {
-          "t": "16:50",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890191#sala"
-         },
-         {
-          "t": "19:40",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890892#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890893#sala"
-         }
-        ],
-        "2027-01-05": [
-         {
-          "t": "14:30",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890192#sala"
-         },
-         {
-          "t": "16:50",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890190#sala"
-         },
-         {
-          "t": "19:40",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/891075#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/891076#sala"
-         }
-        ],
-        "2027-01-06": [
-         {
-          "t": "14:30",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/891148#sala"
-         },
-         {
-          "t": "16:50",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890189#sala"
-         },
-         {
-          "t": "19:40",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890187#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890188#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "id": "fjord",
-     "title": "Fjord",
-     "orig": null,
-     "dir": "Cristian Mungiu",
-     "cast": "Sebastian Stan, Renate Reinsve, Lisa Carlehed",
-     "meta": "Romania · 2026 · 146′ · Dramma",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/v-o-sott-ita-fjord",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/130629/94df938b-fed5-485f-8e4d-d7ca252925fc.jpg",
-     "plot": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della norvegia per ricominciare una nuova vita. quando la figlia…",
-     "age": "+6",
-     "slots": [
-      {
-       "lang": {
-        "cat": "eng",
-        "audio": "V.O. inglese · norvegese · rumeno",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2026-12-31": [
-         {
-          "t": "16:50",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/888055#sala"
-         }
-        ],
-        "2027-01-01": [
-         {
-          "t": "12:10",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/889688#sala"
-         }
-        ],
-        "2027-01-02": [
-         {
-          "t": "12:10",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/889846#sala"
-         }
-        ],
-        "2027-01-03": [
-         {
-          "t": "12:10",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/889847#sala"
-         }
-        ],
-        "2027-01-04": [
-         {
-          "t": "12:10",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/890246#sala"
-         }
-        ],
-        "2027-01-05": [
-         {
-          "t": "10:00",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/891108#sala"
-         }
-        ],
-        "2027-01-06": [
-         {
-          "t": "10:00",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/890244#sala"
-         }
-        ]
-       }
-      },
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano (doppiato)"
-       },
-       "shows": {
-        "2027-01-02": [
-         {
-          "t": "10:00",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/890926#sala"
-         }
-        ],
-        "2027-01-03": [
-         {
-          "t": "10:01",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/890927#sala"
-         }
-        ],
-        "2027-01-04": [
-         {
-          "t": "10:00",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/890928#sala"
-         }
-        ],
-        "2027-01-05": [
-         {
-          "t": "12:00",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/890126#sala"
-         }
-        ],
-        "2027-01-06": [
-         {
-          "t": "12:00",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/890127#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "id": "bentornati-al-sud",
-     "title": "Bentornati al sud",
-     "orig": null,
-     "dir": "Luca Miniero",
-     "cast": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro",
-     "meta": "Italia · 2026 · 90′ · Commedia",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/bentornati-al-sud",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142113/0f0a90a1-64ad-4fe0-8fd6-16cbdb61afd7.jpg",
-     "plot": "Alberto colombo (claudio bisio), ora in pensione, torna a castellabate per aiutare l'amico mattia volpe (alessandro siani) ad aprire un b&b in un vecchio edificio…",
-     "age": "n/p",
-     "slots": [
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano"
-       },
-       "shows": {
-        "2026-12-31": [
-         {
-          "t": "17:20",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/888069#sala"
-         },
-         {
-          "t": "19:30",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/888070#sala"
-         },
-         {
-          "t": "21:40",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-8d5cda01-d7ca-4d1c-b5a9-3e3d55788dd7/887942#sala"
-         }
-        ],
-        "2027-01-01": [
-         {
-          "t": "15:10",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890906#sala"
-         },
-         {
-          "t": "17:20",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890907#sala"
-         },
-         {
-          "t": "19:30",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890908#sala"
-         },
-         {
-          "t": "20:45",
-          "hall": "Nobel",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-aca0da68-6351-4ee7-8d3b-fced08a0eaa0/890001#sala"
-         },
-         {
-          "t": "21:40",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890909#sala"
-         }
-        ],
-        "2027-01-02": [
-         {
-          "t": "15:10",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890910#sala"
-         },
-         {
-          "t": "17:20",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890911#sala"
-         },
-         {
-          "t": "19:30",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890912#sala"
-         },
-         {
-          "t": "21:40",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890913#sala"
-         }
-        ],
-        "2027-01-03": [
-         {
-          "t": "15:10",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890914#sala"
-         },
-         {
-          "t": "17:20",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890915#sala"
-         },
-         {
-          "t": "19:30",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890916#sala"
-         },
-         {
-          "t": "20:45",
-          "hall": "Nobel",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-aca0da68-6351-4ee7-8d3b-fced08a0eaa0/890014#sala"
-         },
-         {
-          "t": "21:40",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890917#sala"
-         }
-        ],
-        "2027-01-04": [
-         {
-          "t": "15:10",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890918#sala"
-         },
-         {
-          "t": "17:20",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890919#sala"
-         },
-         {
-          "t": "19:30",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890920#sala"
-         },
-         {
-          "t": "21:40",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890921#sala"
-         }
-        ],
-        "2027-01-05": [
-         {
-          "t": "15:00",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/891043#sala"
-         },
-         {
-          "t": "17:30",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/891146#sala"
-         },
-         {
-          "t": "19:40",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/891147#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/891042#sala"
-         }
-        ],
-        "2027-01-06": [
-         {
-          "t": "15:00",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890206#sala"
-         },
-         {
-          "t": "17:30",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890207#sala"
-         },
-         {
-          "t": "19:40",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890208#sala"
-         },
-         {
-          "t": "21:50",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890211#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
     {
      "id": "the-debut-la-grande-occasione",
      "title": "The debut - la grande occasione",
@@ -2696,6 +724,648 @@ window.DATA = {
      ]
     },
     {
+     "id": "i-swear-e-piu-forte-di-me",
+     "title": "I swear – È piÚ forte di me",
+     "orig": null,
+     "dir": "Kirk Jones",
+     "cast": "Robert Aramayo, Maxine Peake, Peter Mullan",
+     "meta": "Regno Unito · 2026 · 120′ · Dramma, Storia",
+     "genre": null,
+     "url": "https://www.spaziocinema.info/film/i-swear-2013-e-piu-forte-di-me",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/129871/727e783a-4ad9-403d-809f-1ec1ea112dc5.jpg",
+     "plot": "A quindici anni, john davidson riceve una diagnosi di sindrome di tourette. sfidando ogni difficoltà, affronta un'adolescenza complicata e il passaggio all'età adulta,…",
+     "age": "+10",
+     "slots": [
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano (doppiato)"
+       },
+       "shows": {
+        "2027-01-01": [
+         {
+          "t": "12:20",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/889693#sala"
+         },
+         {
+          "t": "17:00",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/889694#sala"
+         }
+        ],
+        "2027-01-02": [
+         {
+          "t": "12:20",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/889825#sala"
+         },
+         {
+          "t": "17:00",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/889826#sala"
+         },
+         {
+          "t": "18:30",
+          "hall": "Nobel",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026-488be55c-c147-46ff-925c-08205e5c6d09/890106#sala"
+         }
+        ],
+        "2027-01-03": [
+         {
+          "t": "12:20",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/889889#sala"
+         },
+         {
+          "t": "17:00",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/889890#sala"
+         },
+         {
+          "t": "21:40",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/889891#sala"
+         }
+        ],
+        "2027-01-04": [
+         {
+          "t": "12:20",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/890255#sala"
+         },
+         {
+          "t": "17:00",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/890256#sala"
+         },
+         {
+          "t": "21:40",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/890257#sala"
+         }
+        ],
+        "2027-01-05": [
+         {
+          "t": "14:50",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/890260#sala"
+         },
+         {
+          "t": "19:30",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/890261#sala"
+         }
+        ],
+        "2027-01-06": [
+         {
+          "t": "14:50",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/890263#sala"
+         },
+         {
+          "t": "19:30",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/890264#sala"
+         }
+        ]
+       }
+      },
+      {
+       "lang": {
+        "cat": "eng",
+        "audio": "V.O. inglese",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2027-01-01": [
+         {
+          "t": "14:40",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/889696#sala"
+         },
+         {
+          "t": "19:20",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/889697#sala"
+         }
+        ],
+        "2027-01-02": [
+         {
+          "t": "10:00",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/889822#sala"
+         },
+         {
+          "t": "14:40",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/889823#sala"
+         },
+         {
+          "t": "19:20",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/889824#sala"
+         }
+        ],
+        "2027-01-03": [
+         {
+          "t": "10:00",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/889892#sala"
+         },
+         {
+          "t": "14:40",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/889893#sala"
+         },
+         {
+          "t": "19:20",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/889894#sala"
+         }
+        ],
+        "2027-01-04": [
+         {
+          "t": "10:00",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/890270#sala"
+         },
+         {
+          "t": "14:40",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/890271#sala"
+         },
+         {
+          "t": "19:20",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/890272#sala"
+         }
+        ],
+        "2027-01-05": [
+         {
+          "t": "12:30",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/890275#sala"
+         },
+         {
+          "t": "17:10",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/890276#sala"
+         }
+        ],
+        "2027-01-06": [
+         {
+          "t": "12:30",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/890277#sala"
+         },
+         {
+          "t": "17:10",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/890278#sala"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "nella-gioia-e-nel-dolore",
+     "title": "Nella gioia e nel dolore",
+     "orig": null,
+     "dir": "Ferzan özpetek",
+     "cast": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero",
+     "meta": "Italia · 2026 · 136′ · Dramma",
+     "genre": null,
+     "url": "https://www.spaziocinema.info/film/nella-gioia-e-nel-dolore",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/140331/fb49c0fa-ddb5-4763-b109-4652c853a69c.jpg",
+     "plot": "Adriana parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio…",
+     "age": "6+",
+     "slots": [
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano"
+       },
+       "shows": {
+        "2027-01-01": [
+         {
+          "t": "12:20",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889679#sala"
+         },
+         {
+          "t": "14:40",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889677#sala"
+         },
+         {
+          "t": "17:00",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889680#sala"
+         },
+         {
+          "t": "19:10",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889678#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889686#sala"
+         }
+        ],
+        "2027-01-02": [
+         {
+          "t": "12:00",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889793#sala"
+         },
+         {
+          "t": "14:40",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889795#sala"
+         },
+         {
+          "t": "16:45",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889794#sala"
+         },
+         {
+          "t": "19:10",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889796#sala"
+         },
+         {
+          "t": "21:00",
+          "hall": "Nobel",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-7eddf3aa-6a3e-4281-91e0-f5816d8f6666/890020#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889797#sala"
+         }
+        ],
+        "2027-01-03": [
+         {
+          "t": "12:20",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889856#sala"
+         },
+         {
+          "t": "14:40",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889858#sala"
+         },
+         {
+          "t": "17:00",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889857#sala"
+         },
+         {
+          "t": "19:10",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889859#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889860#sala"
+         }
+        ],
+        "2027-01-04": [
+         {
+          "t": "12:20",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890142#sala"
+         },
+         {
+          "t": "14:40",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890144#sala"
+         },
+         {
+          "t": "17:00",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890143#sala"
+         },
+         {
+          "t": "19:10",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890145#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890146#sala"
+         }
+        ],
+        "2027-01-05": [
+         {
+          "t": "14:50",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890290#sala"
+         },
+         {
+          "t": "16:40",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890151#sala"
+         },
+         {
+          "t": "19:15",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890152#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890147#sala"
+         }
+        ],
+        "2027-01-06": [
+         {
+          "t": "14:50",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890291#sala"
+         },
+         {
+          "t": "16:40",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890149#sala"
+         },
+         {
+          "t": "19:15",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890150#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/890148#sala"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "dune-parte-tre",
+     "title": "Dune - Parte Tre",
+     "orig": null,
+     "dir": "D. Villeneuve",
+     "cast": "T. Chalamet, Zendaya, J. Momoa",
+     "meta": "Stati Uniti · 2026 · 140′ · Fantascienza",
+     "genre": null,
+     "url": "https://www.spaziocinema.info/film/v-o-sott-ita-dune-parte-tre",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/137527/af008c86-8b69-42cf-ad18-8e78f07ad1bf.jpg",
+     "plot": "Ambientato quasi due decenni dopo che paul atreides ha preso il controllo dell’impero. ora un imperatore spietato, paul deve affrontare le conseguenze del suo regno…",
+     "age": "n/p",
+     "slots": [
+      {
+       "lang": {
+        "cat": "eng",
+        "audio": "V.O. inglese",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2027-01-01": [
+         {
+          "t": "12:10",
+          "hall": "Astra",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/889673#sala"
+         },
+         {
+          "t": "16:50",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890896#sala"
+         },
+         {
+          "t": "19:00",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/889676#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/889675#sala"
+         }
+        ],
+        "2027-01-02": [
+         {
+          "t": "10:00",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/889804#sala"
+         },
+         {
+          "t": "12:10",
+          "hall": "Astra",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/889802#sala"
+         },
+         {
+          "t": "16:50",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890897#sala"
+         },
+         {
+          "t": "19:00",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/889806#sala"
+         },
+         {
+          "t": "21:30",
+          "hall": "Astra",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/889803#sala"
+         }
+        ],
+        "2027-01-03": [
+         {
+          "t": "10:00",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/889870#sala"
+         },
+         {
+          "t": "12:10",
+          "hall": "Astra",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/889868#sala"
+         },
+         {
+          "t": "16:50",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890898#sala"
+         },
+         {
+          "t": "19:00",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/889872#sala"
+         },
+         {
+          "t": "21:30",
+          "hall": "Astra",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/889869#sala"
+         }
+        ],
+        "2027-01-04": [
+         {
+          "t": "10:00",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890180#sala"
+         },
+         {
+          "t": "12:10",
+          "hall": "Astra",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890171#sala"
+         },
+         {
+          "t": "16:50",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890899#sala"
+         },
+         {
+          "t": "19:00",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890179#sala"
+         },
+         {
+          "t": "21:30",
+          "hall": "Astra",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890172#sala"
+         }
+        ],
+        "2027-01-05": [
+         {
+          "t": "12:10",
+          "hall": "Astra",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890173#sala"
+         },
+         {
+          "t": "19:00",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890178#sala"
+         },
+         {
+          "t": "21:30",
+          "hall": "Astra",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890174#sala"
+         }
+        ],
+        "2027-01-06": [
+         {
+          "t": "12:10",
+          "hall": "Astra",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890175#sala"
+         },
+         {
+          "t": "19:00",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890177#sala"
+         },
+         {
+          "t": "21:30",
+          "hall": "Astra",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/890176#sala"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "club-kid",
+     "title": "Club kid",
+     "orig": null,
+     "dir": "Jordan Firstman",
+     "cast": "Jordan Firstman, Reggie Absolom, Cara Delevingne",
+     "meta": "Stati Uniti · 2026 · 126′ · Commedia, Dramma",
+     "genre": null,
+     "url": "https://www.spaziocinema.info/film/club-kid",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/135909/5c5b133d-a9ab-4931-9e2c-e7cf2952fc98.jpg",
+     "plot": "Per peter green, promoter trentenne di travolgenti serate nella scena dei club newyorkesi, la festa non finisce mai. ogni notte si confonde con la successiva e le…",
+     "age": "+14",
+     "slots": [
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano (doppiato)"
+       },
+       "shows": {
+        "2027-01-02": [
+         {
+          "t": "10:00",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/club-kid_2026-8e3d4288-ea71-4823-9883-4f5dab8158f5/890930#sala"
+         }
+        ],
+        "2027-01-03": [
+         {
+          "t": "10:00",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/club-kid_2026-8e3d4288-ea71-4823-9883-4f5dab8158f5/890931#sala"
+         }
+        ],
+        "2027-01-04": [
+         {
+          "t": "10:00",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/club-kid_2026-8e3d4288-ea71-4823-9883-4f5dab8158f5/890932#sala"
+         }
+        ],
+        "2027-01-05": [
+         {
+          "t": "10:30",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/club-kid_2026-8e3d4288-ea71-4823-9883-4f5dab8158f5/891046#sala"
+         }
+        ],
+        "2027-01-06": [
+         {
+          "t": "12:50",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/club-kid_2026-8e3d4288-ea71-4823-9883-4f5dab8158f5/891045#sala"
+         }
+        ]
+       }
+      },
+      {
+       "lang": {
+        "cat": "eng",
+        "audio": "V.O. inglese",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2027-01-01": [
+         {
+          "t": "17:10",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-club-kid_2026/889704#sala"
+         }
+        ],
+        "2027-01-02": [
+         {
+          "t": "17:10",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-club-kid_2026/889848#sala"
+         }
+        ],
+        "2027-01-03": [
+         {
+          "t": "17:10",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-club-kid_2026/889849#sala"
+         }
+        ],
+        "2027-01-04": [
+         {
+          "t": "17:10",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-club-kid_2026/890363#sala"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
      "id": "il-fuoco-che-ti-porti-dentro",
      "title": "Il fuoco che ti porti dentro",
      "orig": null,
@@ -2754,6 +1424,269 @@ window.DATA = {
           "t": "10:00",
           "hall": "Rubino",
           "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/890266#sala"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "la-venere-elettrica",
+     "title": "La venere elettrica",
+     "orig": "la vénus électrique",
+     "dir": "Pierre Salvadori",
+     "cast": "Pio Marmaï, Anaïs Demoustier, Gilles Lellouche",
+     "meta": "Francia · 2026 · 122′ · Commedia, Dramma",
+     "genre": null,
+     "url": "https://www.spaziocinema.info/film/la-venere-elettrica-la-venus-electrique",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142147/2de196c5-2093-4df2-ad50-1c093f0783de.jpg",
+     "plot": "La storia è ambientata a parigi nei ruggenti anni '20. il protagonista è un pittore rimasto vedovo, antoine, che non riesce più a dipingere dalla morte della moglie e fa…",
+     "age": "n/p",
+     "slots": [
+      {
+       "lang": {
+        "cat": "vo",
+        "audio": "V.O. francese",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2027-01-01": [
+         {
+          "t": "14:30",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/889712#sala"
+         }
+        ],
+        "2027-01-02": [
+         {
+          "t": "14:30",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/889838#sala"
+         }
+        ],
+        "2027-01-03": [
+         {
+          "t": "14:30",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/889839#sala"
+         }
+        ],
+        "2027-01-04": [
+         {
+          "t": "14:30",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/890349#sala"
+         }
+        ],
+        "2027-01-05": [
+         {
+          "t": "14:30",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/890350#sala"
+         }
+        ],
+        "2027-01-06": [
+         {
+          "t": "14:30",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/890351#sala"
+         }
+        ]
+       }
+      },
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano (doppiato)"
+       },
+       "shows": {
+        "2027-01-01": [
+         {
+          "t": "19:30",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/889714#sala"
+         }
+        ],
+        "2027-01-02": [
+         {
+          "t": "10:00",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/889834#sala"
+         },
+         {
+          "t": "19:30",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/889835#sala"
+         }
+        ],
+        "2027-01-03": [
+         {
+          "t": "10:00",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/889837#sala"
+         },
+         {
+          "t": "19:30",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/889836#sala"
+         }
+        ],
+        "2027-01-04": [
+         {
+          "t": "10:00",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/890353#sala"
+         },
+         {
+          "t": "19:30",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/890352#sala"
+         }
+        ],
+        "2027-01-05": [
+         {
+          "t": "10:00",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/890357#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/890354#sala"
+         }
+        ],
+        "2027-01-06": [
+         {
+          "t": "10:00",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/890356#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-84fdf1d8-1510-4c24-bd25-d9fd3e69098c/890355#sala"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "un-talento-per-il-crimine",
+     "title": "Un talento per il crimine",
+     "orig": "a talent for murder",
+     "dir": "Anton Corbijn",
+     "cast": "Helen Mirren, Alden Ehrenreich, Olivia Cooke",
+     "meta": "Stati Uniti · 2026 · 106′ · Crime, Dramma, Thriller",
+     "genre": null,
+     "url": "https://www.spaziocinema.info/film/un-talento-per-il-crimine-a-talent-for-murder",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/140364/1de18009-2bdc-43a8-bcd1-15edb342d4a7.jpg",
+     "plot": "Un ambizioso giovane agente letterario di new york viene inviato in svizzera per convincere la famosa scrittrice patricia highsmith a scrivere un ultimo capitolo…",
+     "age": "n/p",
+     "slots": [
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano (doppiato)"
+       },
+       "shows": {
+        "2027-01-01": [
+         {
+          "t": "15:00",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/talento-del-crimine_2026/889702#sala"
+         }
+        ],
+        "2027-01-02": [
+         {
+          "t": "10:00",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/talento-del-crimine_2026/889840#sala"
+         },
+         {
+          "t": "15:00",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/talento-del-crimine_2026/889841#sala"
+         }
+        ],
+        "2027-01-03": [
+         {
+          "t": "10:00",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/talento-del-crimine_2026/889842#sala"
+         },
+         {
+          "t": "15:00",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/talento-del-crimine_2026/889843#sala"
+         }
+        ],
+        "2027-01-04": [
+         {
+          "t": "10:00",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/talento-del-crimine_2026/890283#sala"
+         },
+         {
+          "t": "15:00",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/talento-del-crimine_2026/890284#sala"
+         }
+        ],
+        "2027-01-05": [
+         {
+          "t": "10:00",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/talento-del-crimine_2026/890285#sala"
+         },
+         {
+          "t": "12:50",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/talento-del-crimine_2026/891044#sala"
+         }
+        ],
+        "2027-01-06": [
+         {
+          "t": "10:00",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/talento-del-crimine_2026/890286#sala"
+         }
+        ]
+       }
+      },
+      {
+       "lang": {
+        "cat": "eng",
+        "audio": "V.O. inglese",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2027-01-01": [
+         {
+          "t": "21:50",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o-_2026/889709#sala"
+         }
+        ],
+        "2027-01-02": [
+         {
+          "t": "21:50",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o-_2026/889844#sala"
+         }
+        ],
+        "2027-01-03": [
+         {
+          "t": "21:50",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o-_2026/889845#sala"
+         }
+        ],
+        "2027-01-04": [
+         {
+          "t": "21:50",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o-_2026/890267#sala"
          }
         ]
        }
@@ -2863,6 +1796,412 @@ window.DATA = {
      ]
     },
     {
+     "id": "salute",
+     "title": "Salute!",
+     "orig": null,
+     "dir": "Riccardo Milani",
+     "cast": "Antonio Albanese, Virginia Raffaele, Francesco Paolantoni",
+     "meta": "Italia · 2026 · 96′ · Commedia",
+     "genre": null,
+     "url": "https://www.spaziocinema.info/film/salute",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/141651/a40496ad-062c-4fa0-8b5b-bf82f87b23bd.jpg",
+     "plot": "Un chirurgo estetico che passa più tempo sui social che in corsia. una primaria che si fa in quattro per i suoi pazienti e non molla mai. un incidente con un camion che…",
+     "age": "n/p",
+     "slots": [
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano"
+       },
+       "shows": {
+        "2027-01-01": [
+         {
+          "t": "12:45",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889670#sala"
+         },
+         {
+          "t": "15:00",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889668#sala"
+         },
+         {
+          "t": "17:15",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889671#sala"
+         },
+         {
+          "t": "19:40",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889669#sala"
+         },
+         {
+          "t": "21:40",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889672#sala"
+         }
+        ],
+        "2027-01-02": [
+         {
+          "t": "10:00",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889788#sala"
+         },
+         {
+          "t": "12:45",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889791#sala"
+         },
+         {
+          "t": "14:50",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889789#sala"
+         },
+         {
+          "t": "17:15",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889801#sala"
+         },
+         {
+          "t": "19:20",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889790#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889792#sala"
+         }
+        ],
+        "2027-01-03": [
+         {
+          "t": "10:30",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889850#sala"
+         },
+         {
+          "t": "12:45",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889853#sala"
+         },
+         {
+          "t": "13:00",
+          "hall": "Nobel",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-f9985810-ee0b-4a22-9c71-90f073f5fc69/890074#sala"
+         },
+         {
+          "t": "15:00",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889851#sala"
+         },
+         {
+          "t": "17:15",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889854#sala"
+         },
+         {
+          "t": "19:40",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889852#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889855#sala"
+         }
+        ],
+        "2027-01-04": [
+         {
+          "t": "10:30",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890128#sala"
+         },
+         {
+          "t": "12:45",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890133#sala"
+         },
+         {
+          "t": "15:00",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890129#sala"
+         },
+         {
+          "t": "17:15",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890134#sala"
+         },
+         {
+          "t": "19:40",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890130#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890141#sala"
+         }
+        ],
+        "2027-01-05": [
+         {
+          "t": "10:30",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-592eaaac-1ad7-4893-a46f-1e28941791cc/890070#sala"
+         },
+         {
+          "t": "12:45",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890135#sala"
+         },
+         {
+          "t": "15:00",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890131#sala"
+         },
+         {
+          "t": "17:15",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890136#sala"
+         },
+         {
+          "t": "19:40",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890132#sala"
+         }
+        ],
+        "2027-01-06": [
+         {
+          "t": "10:30",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890138#sala"
+         },
+         {
+          "t": "15:00",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890139#sala"
+         },
+         {
+          "t": "17:15",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890137#sala"
+         },
+         {
+          "t": "19:40",
+          "hall": "Excelsior",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/890140#sala"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "rocky-sono-io",
+     "title": "Rocky sono io",
+     "orig": null,
+     "dir": "Peter Farrelly",
+     "cast": "Anthony Ippolito, Anna Sophia Robb, P.J. Byrne",
+     "meta": "Stati Uniti · 2026 · 128′ · Dramma, Storia",
+     "genre": null,
+     "url": "https://www.spaziocinema.info/film/rocky-sono-io-1",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142278/1a357ace-805e-4c87-be58-99050def2d07.jpg",
+     "plot": "La vera e appassionante storia di un attore sconosciuto, sylvester stallone, convinto di non essere destinato solo a scrivere rocky, ma a interpretare rocky balboa. dopo…",
+     "age": "n/p",
+     "slots": [
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano (doppiato)"
+       },
+       "shows": {
+        "2027-01-01": [
+         {
+          "t": "14:30",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889690#sala"
+         },
+         {
+          "t": "19:25",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889691#sala"
+         }
+        ],
+        "2027-01-02": [
+         {
+          "t": "10:00",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889812#sala"
+         },
+         {
+          "t": "14:30",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889813#sala"
+         },
+         {
+          "t": "19:25",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889814#sala"
+         }
+        ],
+        "2027-01-03": [
+         {
+          "t": "10:00",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889875#sala"
+         },
+         {
+          "t": "14:30",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889876#sala"
+         },
+         {
+          "t": "19:25",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889877#sala"
+         }
+        ],
+        "2027-01-04": [
+         {
+          "t": "10:00",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/890222#sala"
+         },
+         {
+          "t": "14:30",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/890223#sala"
+         },
+         {
+          "t": "19:25",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/890224#sala"
+         }
+        ],
+        "2027-01-05": [
+         {
+          "t": "14:30",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/891143#sala"
+         },
+         {
+          "t": "19:25",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/891144#sala"
+         }
+        ],
+        "2027-01-06": [
+         {
+          "t": "14:30",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/890229#sala"
+         },
+         {
+          "t": "19:25",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/890230#sala"
+         }
+        ]
+       }
+      },
+      {
+       "lang": {
+        "cat": "eng",
+        "audio": "V.O. inglese",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2027-01-01": [
+         {
+          "t": "17:00",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/889692#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/889699#sala"
+         }
+        ],
+        "2027-01-02": [
+         {
+          "t": "17:00",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/889811#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/889810#sala"
+         }
+        ],
+        "2027-01-03": [
+         {
+          "t": "17:00",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/889874#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/889873#sala"
+         }
+        ],
+        "2027-01-04": [
+         {
+          "t": "17:00",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/890198#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/890193#sala"
+         }
+        ],
+        "2027-01-05": [
+         {
+          "t": "10:00",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/891141#sala"
+         },
+         {
+          "t": "17:00",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/891142#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/890194#sala"
+         }
+        ],
+        "2027-01-06": [
+         {
+          "t": "10:00",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/890233#sala"
+         },
+         {
+          "t": "17:00",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/890196#sala"
+         },
+         {
+          "t": "20:45",
+          "hall": "Nobel",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026-41689366-f06a-41b8-a805-fce880ed28d3/890123#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "President",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-rocky-sono-io_2026/890195#sala"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
      "id": "wild-horse-nine",
      "title": "Wild horse nine",
      "orig": null,
@@ -2933,6 +2272,161 @@ window.DATA = {
      ]
     },
     {
+     "id": "succedera-questa-notte",
+     "title": "Succedera' questa notte",
+     "orig": null,
+     "dir": "Nanni Moretti",
+     "cast": "Louis Garrel, Jasmine Trinca, Angela Finocchiaro",
+     "meta": "Italia · 2026 · 103′ · Commedia, Dramma, Romance",
+     "genre": null,
+     "url": "https://www.spaziocinema.info/film/succedera-questa-notte",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/136173/9ba59e09-2dbb-4935-ab32-5d7215db947a.jpg",
+     "plot": "A oslo, thea e matteo attendono la nascita del loro bambino. nel frattempo, a mumbai, carlo chiede a greta di sposarlo in pubblico. sette anni dopo, a roma, matteo sta…",
+     "age": "6+",
+     "slots": [
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano"
+       },
+       "shows": {
+        "2027-01-01": [
+         {
+          "t": "14:40",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890882#sala"
+         },
+         {
+          "t": "16:50",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/889681#sala"
+         },
+         {
+          "t": "19:40",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890883#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890884#sala"
+         }
+        ],
+        "2027-01-02": [
+         {
+          "t": "14:40",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890885#sala"
+         },
+         {
+          "t": "16:50",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/889830#sala"
+         },
+         {
+          "t": "19:40",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890886#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890887#sala"
+         }
+        ],
+        "2027-01-03": [
+         {
+          "t": "14:40",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890888#sala"
+         },
+         {
+          "t": "16:50",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/889878#sala"
+         },
+         {
+          "t": "19:40",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890889#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890890#sala"
+         }
+        ],
+        "2027-01-04": [
+         {
+          "t": "14:40",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890891#sala"
+         },
+         {
+          "t": "16:50",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890191#sala"
+         },
+         {
+          "t": "19:40",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890892#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890893#sala"
+         }
+        ],
+        "2027-01-05": [
+         {
+          "t": "14:30",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890192#sala"
+         },
+         {
+          "t": "16:50",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890190#sala"
+         },
+         {
+          "t": "19:40",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/891075#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/891076#sala"
+         }
+        ],
+        "2027-01-06": [
+         {
+          "t": "14:30",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/891148#sala"
+         },
+         {
+          "t": "16:50",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890189#sala"
+         },
+         {
+          "t": "19:40",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890187#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890188#sala"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
      "id": "la-gradiva",
      "title": "La Gradiva",
      "orig": null,
@@ -2978,6 +2472,280 @@ window.DATA = {
           "t": "12:20",
           "hall": "Abanella",
           "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-la-gradiva_2026-2973e5c9-781b-48e6-8496-24c5560ef039/890904#sala"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "fjord",
+     "title": "Fjord",
+     "orig": null,
+     "dir": "Cristian Mungiu",
+     "cast": "Sebastian Stan, Renate Reinsve, Lisa Carlehed",
+     "meta": "Romania · 2026 · 146′ · Dramma",
+     "genre": null,
+     "url": "https://www.spaziocinema.info/film/v-o-sott-ita-fjord",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/130629/94df938b-fed5-485f-8e4d-d7ca252925fc.jpg",
+     "plot": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della norvegia per ricominciare una nuova vita. quando la figlia…",
+     "age": "+6",
+     "slots": [
+      {
+       "lang": {
+        "cat": "eng",
+        "audio": "V.O. inglese · norvegese · rumeno",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2027-01-01": [
+         {
+          "t": "12:10",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/889688#sala"
+         }
+        ],
+        "2027-01-02": [
+         {
+          "t": "12:10",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/889846#sala"
+         }
+        ],
+        "2027-01-03": [
+         {
+          "t": "12:10",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/889847#sala"
+         }
+        ],
+        "2027-01-04": [
+         {
+          "t": "12:10",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/890246#sala"
+         }
+        ],
+        "2027-01-05": [
+         {
+          "t": "10:00",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/891108#sala"
+         }
+        ],
+        "2027-01-06": [
+         {
+          "t": "10:00",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/890244#sala"
+         }
+        ]
+       }
+      },
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano (doppiato)"
+       },
+       "shows": {
+        "2027-01-02": [
+         {
+          "t": "10:00",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/890926#sala"
+         }
+        ],
+        "2027-01-03": [
+         {
+          "t": "10:01",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/890927#sala"
+         }
+        ],
+        "2027-01-04": [
+         {
+          "t": "10:00",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/890928#sala"
+         }
+        ],
+        "2027-01-05": [
+         {
+          "t": "12:00",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/890126#sala"
+         }
+        ],
+        "2027-01-06": [
+         {
+          "t": "12:00",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/890127#sala"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "bentornati-al-sud",
+     "title": "Bentornati al sud",
+     "orig": null,
+     "dir": "Luca Miniero",
+     "cast": "Claudio Bisio, Alessandro Siani, Angela Finocchiaro",
+     "meta": "Italia · 2026 · 90′ · Commedia",
+     "genre": null,
+     "url": "https://www.spaziocinema.info/film/bentornati-al-sud",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142113/0f0a90a1-64ad-4fe0-8fd6-16cbdb61afd7.jpg",
+     "plot": "Alberto colombo (claudio bisio), ora in pensione, torna a castellabate per aiutare l'amico mattia volpe (alessandro siani) ad aprire un b&b in un vecchio edificio…",
+     "age": "n/p",
+     "slots": [
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano"
+       },
+       "shows": {
+        "2027-01-01": [
+         {
+          "t": "15:10",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890906#sala"
+         },
+         {
+          "t": "17:20",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890907#sala"
+         },
+         {
+          "t": "19:30",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890908#sala"
+         },
+         {
+          "t": "20:45",
+          "hall": "Nobel",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-aca0da68-6351-4ee7-8d3b-fced08a0eaa0/890001#sala"
+         },
+         {
+          "t": "21:40",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890909#sala"
+         }
+        ],
+        "2027-01-02": [
+         {
+          "t": "15:10",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890910#sala"
+         },
+         {
+          "t": "17:20",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890911#sala"
+         },
+         {
+          "t": "19:30",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890912#sala"
+         },
+         {
+          "t": "21:40",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890913#sala"
+         }
+        ],
+        "2027-01-03": [
+         {
+          "t": "15:10",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890914#sala"
+         },
+         {
+          "t": "17:20",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890915#sala"
+         },
+         {
+          "t": "19:30",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890916#sala"
+         },
+         {
+          "t": "20:45",
+          "hall": "Nobel",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-aca0da68-6351-4ee7-8d3b-fced08a0eaa0/890014#sala"
+         },
+         {
+          "t": "21:40",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890917#sala"
+         }
+        ],
+        "2027-01-04": [
+         {
+          "t": "15:10",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890918#sala"
+         },
+         {
+          "t": "17:20",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890919#sala"
+         },
+         {
+          "t": "19:30",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890920#sala"
+         },
+         {
+          "t": "21:40",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890921#sala"
+         }
+        ],
+        "2027-01-05": [
+         {
+          "t": "15:00",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/891043#sala"
+         },
+         {
+          "t": "17:30",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/891146#sala"
+         },
+         {
+          "t": "19:40",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/891147#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/891042#sala"
+         }
+        ],
+        "2027-01-06": [
+         {
+          "t": "15:00",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890206#sala"
+         },
+         {
+          "t": "17:30",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890207#sala"
+         },
+         {
+          "t": "19:40",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890208#sala"
+         },
+         {
+          "t": "21:50",
+          "hall": "Obraz",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890211#sala"
          }
         ]
        }
