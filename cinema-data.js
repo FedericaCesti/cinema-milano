@@ -1,19 +1,13 @@
 window.DATA = {
- "updated": "31/12/2026 22:50",
- "updatedLong": "giovedì 31 dicembre 2026",
- "today": "2026-12-31",
+ "updated": "01/01/2027 16:45",
+ "updatedLong": "venerdì 1 gennaio 2027",
+ "today": "2027-01-01",
  "days": [
-  {
-   "key": "2026-12-31",
-   "short": "Gio 31",
-   "long": "giovedì 31 dicembre 2026",
-   "today": true
-  },
   {
    "key": "2027-01-01",
    "short": "Ven 1",
    "long": "venerdì 1 gennaio 2027",
-   "today": false
+   "today": true
   },
   {
    "key": "2027-01-02",
@@ -44,6 +38,12 @@ window.DATA = {
    "short": "Mer 6",
    "long": "mercoledì 6 gennaio 2027",
    "today": false
+  },
+  {
+   "key": "2027-01-07",
+   "short": "Gio 7",
+   "long": "giovedì 7 gennaio 2027",
+   "today": false
   }
  ],
  "cinemas": [
@@ -61,166 +61,6 @@ window.DATA = {
    "keepVisible": false,
    "noDayText": "Nessuno spettacolo in questo giorno.",
    "films": [
-    {
-     "id": "brindisi-di-capodanno",
-     "title": "brindisi di capodanno",
-     "dir": null,
-     "cast": null,
-     "meta": null,
-     "genre": null,
-     "url": "https://bandhi.it/bah/beltrade/production/brindisi-di-capodanno/",
-     "poster": null,
-     "slots": [
-      {
-       "lang": {
-        "cat": "vo",
-        "audio": "V.O."
-       },
-       "shows": {
-        "2026-12-31": [
-         "23:59"
-        ]
-       },
-       "tbd": []
-      }
-     ]
-    },
-    {
-     "id": "werwulf",
-     "title": "WERWULF",
-     "dir": "Robert Eggers",
-     "cast": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp",
-     "meta": "Regno UnitoStati Uniti · 2026 · 120′",
-     "genre": null,
-     "url": "https://bandhi.it/bah/beltrade/production/werwulf/",
-     "poster": null,
-     "slots": [
-      {
-       "lang": {
-        "cat": "vo",
-        "audio": "V.O. inglese antico · inglese",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2027-01-01": [
-         "10:40",
-         "20:20"
-        ],
-        "2027-01-02": [
-         "22:00"
-        ],
-        "2027-01-03": [
-         "19:30"
-        ],
-        "2027-01-04": [
-         "21:40"
-        ],
-        "2027-01-05": [
-         "17:30"
-        ],
-        "2027-01-06": [
-         "19:30"
-        ]
-       },
-       "tbd": []
-      }
-     ]
-    },
-    {
-     "id": "succedera-questa-notte",
-     "title": "SUCCEDERÀ QUESTA NOTTE",
-     "dir": "Nanni Moretti",
-     "cast": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot, Angela Finocchiaro, Melina Åkerman",
-     "meta": "Italia · Francia · Spagna · 2026 · 103′",
-     "genre": null,
-     "url": "https://bandhi.it/bah/beltrade/production/succedera-questa-notte/",
-     "poster": null,
-     "slots": [
-      {
-       "lang": {
-        "cat": "vo",
-        "audio": "V.O. italiano · inglese · francese",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2027-01-01": [
-         "12:50"
-        ],
-        "2027-01-03": [
-         "15:10"
-        ],
-        "2027-01-04": [
-         "10:50"
-        ],
-        "2027-01-06": [
-         "13:10"
-        ]
-       },
-       "tbd": []
-      }
-     ]
-    },
-    {
-     "id": "la-gabbianella-e-il-gatto",
-     "title": "LA GABBIANELLA E IL GATTO",
-     "dir": "Enzo D’Alò",
-     "cast": "Luis Sepúlveda, Carlo Verdone, Antonio Albanese, Melba Ruffo, Veronica Puccio e Domitilla D’Amico",
-     "meta": "Italia · 1998 · 79′",
-     "genre": null,
-     "url": "https://bandhi.it/bah/beltrade/production/la-gabbianella-e-il-gatto/",
-     "poster": null,
-     "slots": [
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano"
-       },
-       "shows": {
-        "2027-01-01": [
-         "14:40"
-        ],
-        "2027-01-02": [
-         "10:40"
-        ]
-       },
-       "tbd": []
-      }
-     ]
-    },
-    {
-     "id": "i-swear-e-piu-forte-di-me",
-     "title": "I SWEAR – È PIÙ FORTE DI ME",
-     "dir": "Kirk Jones",
-     "cast": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
-     "meta": "Regno Unito · Irlanda 2025 · 120′",
-     "genre": null,
-     "url": "https://bandhi.it/bah/beltrade/production/i-swear/",
-     "poster": null,
-     "slots": [
-      {
-       "lang": {
-        "cat": "vo",
-        "audio": "V.O. inglese · scozzese",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2027-01-01": [
-         "16:10"
-        ],
-        "2027-01-02": [
-         "17:50"
-        ],
-        "2027-01-03": [
-         "10:40"
-        ],
-        "2027-01-04": [
-         "12:40"
-        ]
-       },
-       "tbd": []
-      }
-     ]
-    },
     {
      "id": "the-debut-la-grande-occasione",
      "title": "THE DEBUT – LA GRANDE OCCASIONE",
@@ -262,6 +102,46 @@ window.DATA = {
      ]
     },
     {
+     "id": "werwulf",
+     "title": "WERWULF",
+     "dir": "Robert Eggers",
+     "cast": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp",
+     "meta": "Regno UnitoStati Uniti · 2026 · 120′",
+     "genre": null,
+     "url": "https://bandhi.it/bah/beltrade/production/werwulf/",
+     "poster": null,
+     "slots": [
+      {
+       "lang": {
+        "cat": "vo",
+        "audio": "V.O. inglese antico · inglese",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2027-01-01": [
+         "20:20"
+        ],
+        "2027-01-02": [
+         "22:00"
+        ],
+        "2027-01-03": [
+         "19:30"
+        ],
+        "2027-01-04": [
+         "21:40"
+        ],
+        "2027-01-05": [
+         "17:30"
+        ],
+        "2027-01-06": [
+         "19:30"
+        ]
+       },
+       "tbd": []
+      }
+     ]
+    },
+    {
      "id": "club-kid",
      "title": "CLUB KID",
      "dir": "Jordan Firstman",
@@ -289,6 +169,30 @@ window.DATA = {
         ],
         "2027-01-05": [
          "22:00"
+        ]
+       },
+       "tbd": []
+      }
+     ]
+    },
+    {
+     "id": "la-gabbianella-e-il-gatto",
+     "title": "LA GABBIANELLA E IL GATTO",
+     "dir": "Enzo D’Alò",
+     "cast": "Luis Sepúlveda, Carlo Verdone, Antonio Albanese, Melba Ruffo, Veronica Puccio e Domitilla D’Amico",
+     "meta": "Italia · 1998 · 79′",
+     "genre": null,
+     "url": "https://bandhi.it/bah/beltrade/production/la-gabbianella-e-il-gatto/",
+     "poster": null,
+     "slots": [
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano"
+       },
+       "shows": {
+        "2027-01-02": [
+         "10:40"
         ]
        },
        "tbd": []
@@ -346,6 +250,37 @@ window.DATA = {
      ]
     },
     {
+     "id": "i-swear-e-piu-forte-di-me",
+     "title": "I SWEAR – È PIÙ FORTE DI ME",
+     "dir": "Kirk Jones",
+     "cast": "Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan",
+     "meta": "Regno Unito · Irlanda 2025 · 120′",
+     "genre": null,
+     "url": "https://bandhi.it/bah/beltrade/production/i-swear/",
+     "poster": null,
+     "slots": [
+      {
+       "lang": {
+        "cat": "vo",
+        "audio": "V.O. inglese · scozzese",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2027-01-02": [
+         "17:50"
+        ],
+        "2027-01-03": [
+         "10:40"
+        ],
+        "2027-01-04": [
+         "12:40"
+        ]
+       },
+       "tbd": []
+      }
+     ]
+    },
+    {
      "id": "fjord",
      "title": "FJORD",
      "dir": "Cristian Mungiu",
@@ -367,6 +302,37 @@ window.DATA = {
         ],
         "2027-01-06": [
          "10:40"
+        ]
+       },
+       "tbd": []
+      }
+     ]
+    },
+    {
+     "id": "succedera-questa-notte",
+     "title": "SUCCEDERÀ QUESTA NOTTE",
+     "dir": "Nanni Moretti",
+     "cast": "Louis Garrel, Jasmine Trinca, Hippolyte Girardot, Angela Finocchiaro, Melina Åkerman",
+     "meta": "Italia · Francia · Spagna · 2026 · 103′",
+     "genre": null,
+     "url": "https://bandhi.it/bah/beltrade/production/succedera-questa-notte/",
+     "poster": null,
+     "slots": [
+      {
+       "lang": {
+        "cat": "vo",
+        "audio": "V.O. italiano · inglese · francese",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2027-01-03": [
+         "15:10"
+        ],
+        "2027-01-04": [
+         "10:50"
+        ],
+        "2027-01-06": [
+         "13:10"
         ]
        },
        "tbd": []
@@ -498,11 +464,6 @@ window.DATA = {
        "shows": {
         "2027-01-01": [
          {
-          "t": "12:20",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/the-debut-la-grande-occasione_2026-3c01c51a-59bd-4f13-b69c-13e20e609291/889716#sala"
-         },
-         {
           "t": "17:10",
           "hall": "Astra",
           "link": "https://anteo.spaziocinema.18tickets.it/film/the-debut-la-grande-occasione_2026-3c01c51a-59bd-4f13-b69c-13e20e609291/889715#sala"
@@ -618,11 +579,6 @@ window.DATA = {
        },
        "shows": {
         "2027-01-01": [
-         {
-          "t": "15:00",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/the-debut-la-grande-occasione-v-o-_2026-f02adaf1-63fe-4848-a29c-50ed00a623c2/889719#sala"
-         },
          {
           "t": "19:20",
           "hall": "Astra",
@@ -744,11 +700,6 @@ window.DATA = {
        "shows": {
         "2027-01-01": [
          {
-          "t": "12:20",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/889693#sala"
-         },
-         {
           "t": "17:00",
           "hall": "Obraz",
           "link": "https://anteo.spaziocinema.18tickets.it/film/i-swear-e-piu-forte-di-me_2026/889694#sala"
@@ -839,11 +790,6 @@ window.DATA = {
        },
        "shows": {
         "2027-01-01": [
-         {
-          "t": "14:40",
-          "hall": "Obraz",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-i-swear-e-piu-forte-di-me_2026-40b62ee7-82ce-4c0f-90ad-62919ad707cd/889696#sala"
-         },
          {
           "t": "19:20",
           "hall": "Obraz",
@@ -949,16 +895,6 @@ window.DATA = {
        },
        "shows": {
         "2027-01-01": [
-         {
-          "t": "12:20",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889679#sala"
-         },
-         {
-          "t": "14:40",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/nella-gioia-e-nel-dolore_2026-92792ede-bd98-4b13-a0e6-84a503526076/889677#sala"
-         },
          {
           "t": "17:00",
           "hall": "Excelsior",
@@ -1130,11 +1066,6 @@ window.DATA = {
        },
        "shows": {
         "2027-01-01": [
-         {
-          "t": "12:10",
-          "hall": "Astra",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/dune-parte-tre-v-o-_2026-62f62340-a9c3-4392-818b-51ce69bf817d/889673#sala"
-         },
          {
           "t": "16:50",
           "hall": "Astoria",
@@ -1366,71 +1297,6 @@ window.DATA = {
      ]
     },
     {
-     "id": "il-fuoco-che-ti-porti-dentro",
-     "title": "Il fuoco che ti porti dentro",
-     "orig": null,
-     "dir": "Edoardo De Angelis",
-     "cast": "Vanessa Scalera, Lino Musella, Elena Radonicich",
-     "meta": "Italia · 2026 · 94′ · Dramma",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/il-fuoco-che-ti-porti-dentro",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/130662/6624401f-5bf6-47d1-9e0b-0c517e2d92d2.jpg",
-     "plot": "Antonio, fuggito molti anni fa da napoli, ha costruito a milano una famiglia e una carriera di successo, lontano da sua madre angela, una donna esagerata nel bene e nel…",
-     "age": "10+",
-     "slots": [
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano"
-       },
-       "shows": {
-        "2027-01-01": [
-         {
-          "t": "12:45",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/890877#sala"
-         }
-        ],
-        "2027-01-02": [
-         {
-          "t": "12:45",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/890878#sala"
-         }
-        ],
-        "2027-01-03": [
-         {
-          "t": "12:45",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/890879#sala"
-         }
-        ],
-        "2027-01-04": [
-         {
-          "t": "12:45",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/890880#sala"
-         }
-        ],
-        "2027-01-05": [
-         {
-          "t": "10:00",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/890265#sala"
-         }
-        ],
-        "2027-01-06": [
-         {
-          "t": "10:00",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/890266#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
      "id": "la-venere-elettrica",
      "title": "La venere elettrica",
      "orig": "la vénus électrique",
@@ -1443,57 +1309,6 @@ window.DATA = {
      "plot": "La storia è ambientata a parigi nei ruggenti anni '20. il protagonista è un pittore rimasto vedovo, antoine, che non riesce più a dipingere dalla morte della moglie e fa…",
      "age": "n/p",
      "slots": [
-      {
-       "lang": {
-        "cat": "vo",
-        "audio": "V.O. francese",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2027-01-01": [
-         {
-          "t": "14:30",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/889712#sala"
-         }
-        ],
-        "2027-01-02": [
-         {
-          "t": "14:30",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/889838#sala"
-         }
-        ],
-        "2027-01-03": [
-         {
-          "t": "14:30",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/889839#sala"
-         }
-        ],
-        "2027-01-04": [
-         {
-          "t": "14:30",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/890349#sala"
-         }
-        ],
-        "2027-01-05": [
-         {
-          "t": "14:30",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/890350#sala"
-         }
-        ],
-        "2027-01-06": [
-         {
-          "t": "14:30",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/890351#sala"
-         }
-        ]
-       }
-      },
       {
        "lang": {
         "cat": "ita",
@@ -1568,6 +1383,50 @@ window.DATA = {
          }
         ]
        }
+      },
+      {
+       "lang": {
+        "cat": "vo",
+        "audio": "V.O. francese",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2027-01-02": [
+         {
+          "t": "14:30",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/889838#sala"
+         }
+        ],
+        "2027-01-03": [
+         {
+          "t": "14:30",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/889839#sala"
+         }
+        ],
+        "2027-01-04": [
+         {
+          "t": "14:30",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/890349#sala"
+         }
+        ],
+        "2027-01-05": [
+         {
+          "t": "14:30",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/890350#sala"
+         }
+        ],
+        "2027-01-06": [
+         {
+          "t": "14:30",
+          "hall": "Abadan",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/la-venere-elettrica-la-venus-electrique-_2026-de941a1c-4fed-4ff7-b361-7ebfa79a4bfd/890351#sala"
+         }
+        ]
+       }
       }
      ]
     },
@@ -1590,13 +1449,6 @@ window.DATA = {
         "audio": "In italiano (doppiato)"
        },
        "shows": {
-        "2027-01-01": [
-         {
-          "t": "15:00",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/talento-del-crimine_2026/889702#sala"
-         }
-        ],
         "2027-01-02": [
          {
           "t": "10:00",
@@ -1816,16 +1668,6 @@ window.DATA = {
        "shows": {
         "2027-01-01": [
          {
-          "t": "12:45",
-          "hall": "President",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889670#sala"
-         },
-         {
-          "t": "15:00",
-          "hall": "Excelsior",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889668#sala"
-         },
-         {
           "t": "17:15",
           "hall": "President",
           "link": "https://anteo.spaziocinema.18tickets.it/film/salute-_2026-5afb0a8f-1740-41f4-ab51-80199d3a3b16/889671#sala"
@@ -1997,112 +1839,17 @@ window.DATA = {
     },
     {
      "id": "rocky-sono-io",
-     "title": "Rocky sono io",
+     "title": "Rocky Sono Io",
      "orig": null,
-     "dir": "Peter Farrelly",
-     "cast": "Anthony Ippolito, Anna Sophia Robb, P.J. Byrne",
-     "meta": "Stati Uniti · 2026 · 128′ · Dramma, Storia",
+     "dir": "P. Farrelly",
+     "cast": "A. Ippolito, A. S. Robb, P. J. Byrne",
+     "meta": "Stati Uniti · 2026 · 128′ · Drammatico",
      "genre": null,
-     "url": "https://www.spaziocinema.info/film/rocky-sono-io-1",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142278/1a357ace-805e-4c87-be58-99050def2d07.jpg",
-     "plot": "La vera e appassionante storia di un attore sconosciuto, sylvester stallone, convinto di non essere destinato solo a scrivere rocky, ma a interpretare rocky balboa. dopo…",
-     "age": "n/p",
+     "url": "https://www.spaziocinema.info/film/v-o-sott-ita-rocky-sono-io",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/142945/919ec9eb-b585-4f08-8803-8b62aa0bc508.jpg",
+     "plot": "La vera storia di silvester stallone, che dopo aver scritto la sceneggiatura di rocky, rischia tutto per diventarne l'attore protagonista.",
+     "age": "T",
      "slots": [
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano (doppiato)"
-       },
-       "shows": {
-        "2027-01-01": [
-         {
-          "t": "14:30",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889690#sala"
-         },
-         {
-          "t": "19:25",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889691#sala"
-         }
-        ],
-        "2027-01-02": [
-         {
-          "t": "10:00",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889812#sala"
-         },
-         {
-          "t": "14:30",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889813#sala"
-         },
-         {
-          "t": "19:25",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889814#sala"
-         }
-        ],
-        "2027-01-03": [
-         {
-          "t": "10:00",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889875#sala"
-         },
-         {
-          "t": "14:30",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889876#sala"
-         },
-         {
-          "t": "19:25",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889877#sala"
-         }
-        ],
-        "2027-01-04": [
-         {
-          "t": "10:00",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/890222#sala"
-         },
-         {
-          "t": "14:30",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/890223#sala"
-         },
-         {
-          "t": "19:25",
-          "hall": "Rubino",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/890224#sala"
-         }
-        ],
-        "2027-01-05": [
-         {
-          "t": "14:30",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/891143#sala"
-         },
-         {
-          "t": "19:25",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/891144#sala"
-         }
-        ],
-        "2027-01-06": [
-         {
-          "t": "14:30",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/890229#sala"
-         },
-         {
-          "t": "19:25",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/890230#sala"
-         }
-        ]
-       }
-      },
       {
        "lang": {
         "cat": "eng",
@@ -2198,6 +1945,96 @@ window.DATA = {
          }
         ]
        }
+      },
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano (doppiato)"
+       },
+       "shows": {
+        "2027-01-01": [
+         {
+          "t": "19:25",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889691#sala"
+         }
+        ],
+        "2027-01-02": [
+         {
+          "t": "10:00",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889812#sala"
+         },
+         {
+          "t": "14:30",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889813#sala"
+         },
+         {
+          "t": "19:25",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889814#sala"
+         }
+        ],
+        "2027-01-03": [
+         {
+          "t": "10:00",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889875#sala"
+         },
+         {
+          "t": "14:30",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889876#sala"
+         },
+         {
+          "t": "19:25",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/889877#sala"
+         }
+        ],
+        "2027-01-04": [
+         {
+          "t": "10:00",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/890222#sala"
+         },
+         {
+          "t": "14:30",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/890223#sala"
+         },
+         {
+          "t": "19:25",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/890224#sala"
+         }
+        ],
+        "2027-01-05": [
+         {
+          "t": "14:30",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/891143#sala"
+         },
+         {
+          "t": "19:25",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/891144#sala"
+         }
+        ],
+        "2027-01-06": [
+         {
+          "t": "14:30",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/890229#sala"
+         },
+         {
+          "t": "19:25",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/rocky-sono-io_2026/890230#sala"
+         }
+        ]
+       }
       }
      ]
     },
@@ -2221,11 +2058,6 @@ window.DATA = {
        },
        "shows": {
         "2027-01-01": [
-         {
-          "t": "12:20",
-          "hall": "Abadan",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/wild-horse-nine_2026-9a4c11f3-5920-4421-9817-dd68613d6ff0/889710#sala"
-         },
          {
           "t": "18:30",
           "hall": "Nobel",
@@ -2291,11 +2123,6 @@ window.DATA = {
        },
        "shows": {
         "2027-01-01": [
-         {
-          "t": "14:40",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/succedera-questa-notte_2026-816d1b7b-bf3b-4455-b41c-654cde96c84a/890882#sala"
-         },
          {
           "t": "16:50",
           "hall": "Abadan",
@@ -2427,167 +2254,6 @@ window.DATA = {
      ]
     },
     {
-     "id": "la-gradiva",
-     "title": "La Gradiva",
-     "orig": null,
-     "dir": "Marine Atlan",
-     "cast": "Colas Quignard, Antonia Buresi, Mitia Capellier Audat",
-     "meta": "Francia · 2026 · 145′ · Dramma",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/v-o-sott-ita-la-gradiva-1",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/128715/0f09dad0-5926-4964-be5e-5f30717f86db.jpg",
-     "plot": "La gradiva, una coproduzione italo-francese con un cast di giovanissimi d'oltralpe, è la storia di un gruppo di adolescenti sulle soglie della vita adulta, vicini alla…",
-     "age": "+6",
-     "slots": [
-      {
-       "lang": {
-        "cat": "vo",
-        "audio": "V.O. francese",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2027-01-01": [
-         {
-          "t": "12:20",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-la-gradiva_2026-2973e5c9-781b-48e6-8496-24c5560ef039/890901#sala"
-         }
-        ],
-        "2027-01-02": [
-         {
-          "t": "12:20",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-la-gradiva_2026-2973e5c9-781b-48e6-8496-24c5560ef039/890902#sala"
-         }
-        ],
-        "2027-01-03": [
-         {
-          "t": "12:20",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-la-gradiva_2026-2973e5c9-781b-48e6-8496-24c5560ef039/890903#sala"
-         }
-        ],
-        "2027-01-04": [
-         {
-          "t": "12:20",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-la-gradiva_2026-2973e5c9-781b-48e6-8496-24c5560ef039/890904#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
-     "id": "fjord",
-     "title": "Fjord",
-     "orig": null,
-     "dir": "Cristian Mungiu",
-     "cast": "Sebastian Stan, Renate Reinsve, Lisa Carlehed",
-     "meta": "Romania · 2026 · 146′ · Dramma",
-     "genre": null,
-     "url": "https://www.spaziocinema.info/film/v-o-sott-ita-fjord",
-     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/130629/94df938b-fed5-485f-8e4d-d7ca252925fc.jpg",
-     "plot": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della norvegia per ricominciare una nuova vita. quando la figlia…",
-     "age": "+6",
-     "slots": [
-      {
-       "lang": {
-        "cat": "eng",
-        "audio": "V.O. inglese · norvegese · rumeno",
-        "sub": "sott. ITA"
-       },
-       "shows": {
-        "2027-01-01": [
-         {
-          "t": "12:10",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/889688#sala"
-         }
-        ],
-        "2027-01-02": [
-         {
-          "t": "12:10",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/889846#sala"
-         }
-        ],
-        "2027-01-03": [
-         {
-          "t": "12:10",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/889847#sala"
-         }
-        ],
-        "2027-01-04": [
-         {
-          "t": "12:10",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/890246#sala"
-         }
-        ],
-        "2027-01-05": [
-         {
-          "t": "10:00",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/891108#sala"
-         }
-        ],
-        "2027-01-06": [
-         {
-          "t": "10:00",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/890244#sala"
-         }
-        ]
-       }
-      },
-      {
-       "lang": {
-        "cat": "ita",
-        "audio": "In italiano (doppiato)"
-       },
-       "shows": {
-        "2027-01-02": [
-         {
-          "t": "10:00",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/890926#sala"
-         }
-        ],
-        "2027-01-03": [
-         {
-          "t": "10:01",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/890927#sala"
-         }
-        ],
-        "2027-01-04": [
-         {
-          "t": "10:00",
-          "hall": "Astoria",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/890928#sala"
-         }
-        ],
-        "2027-01-05": [
-         {
-          "t": "12:00",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/890126#sala"
-         }
-        ],
-        "2027-01-06": [
-         {
-          "t": "12:00",
-          "hall": "De amicis",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/890127#sala"
-         }
-        ]
-       }
-      }
-     ]
-    },
-    {
      "id": "bentornati-al-sud",
      "title": "Bentornati al sud",
      "orig": null,
@@ -2607,11 +2273,6 @@ window.DATA = {
        },
        "shows": {
         "2027-01-01": [
-         {
-          "t": "15:10",
-          "hall": "Abanella",
-          "link": "https://anteo.spaziocinema.18tickets.it/film/bentornati-al-sud_2026-a9da3079-1ce9-4cc3-91ce-fdc158fcea35/890906#sala"
-         },
          {
           "t": "17:20",
           "hall": "Abanella",
@@ -2753,6 +2414,166 @@ window.DATA = {
      ]
     },
     {
+     "id": "fjord",
+     "title": "Fjord",
+     "orig": null,
+     "dir": "Cristian Mungiu",
+     "cast": "Sebastian Stan, Renate Reinsve, Lisa Carlehed",
+     "meta": "Romania · 2026 · 146′ · Dramma",
+     "genre": null,
+     "url": "https://www.spaziocinema.info/film/fjord",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/126735/f65194d3-b17d-4a2b-9fa7-f13a024822b7.jpg",
+     "plot": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della norvegia per ricominciare una nuova vita. quando la figlia…",
+     "age": "+6",
+     "slots": [
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano (doppiato)"
+       },
+       "shows": {
+        "2027-01-02": [
+         {
+          "t": "10:00",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/890926#sala"
+         }
+        ],
+        "2027-01-03": [
+         {
+          "t": "10:01",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/890927#sala"
+         }
+        ],
+        "2027-01-04": [
+         {
+          "t": "10:00",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/890928#sala"
+         }
+        ],
+        "2027-01-05": [
+         {
+          "t": "12:00",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/890126#sala"
+         }
+        ],
+        "2027-01-06": [
+         {
+          "t": "12:00",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/fjord_2026-833c7241-4862-4d86-aae5-153fad0b227d/890127#sala"
+         }
+        ]
+       }
+      },
+      {
+       "lang": {
+        "cat": "eng",
+        "audio": "V.O. inglese · norvegese · rumeno",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2027-01-02": [
+         {
+          "t": "12:10",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/889846#sala"
+         }
+        ],
+        "2027-01-03": [
+         {
+          "t": "12:10",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/889847#sala"
+         }
+        ],
+        "2027-01-04": [
+         {
+          "t": "12:10",
+          "hall": "De amicis",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/890246#sala"
+         }
+        ],
+        "2027-01-05": [
+         {
+          "t": "10:00",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/891108#sala"
+         }
+        ],
+        "2027-01-06": [
+         {
+          "t": "10:00",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-fjord_2026-3bc984fa-7b00-4788-bbaf-9be92c2954d0/890244#sala"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "il-fuoco-che-ti-porti-dentro",
+     "title": "Il fuoco che ti porti dentro",
+     "orig": null,
+     "dir": "Edoardo De Angelis",
+     "cast": "Vanessa Scalera, Lino Musella, Elena Radonicich",
+     "meta": "Italia · 2026 · 94′ · Dramma",
+     "genre": null,
+     "url": "https://www.spaziocinema.info/film/il-fuoco-che-ti-porti-dentro",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/130662/6624401f-5bf6-47d1-9e0b-0c517e2d92d2.jpg",
+     "plot": "Antonio, fuggito molti anni fa da napoli, ha costruito a milano una famiglia e una carriera di successo, lontano da sua madre angela, una donna esagerata nel bene e nel…",
+     "age": "10+",
+     "slots": [
+      {
+       "lang": {
+        "cat": "ita",
+        "audio": "In italiano"
+       },
+       "shows": {
+        "2027-01-02": [
+         {
+          "t": "12:45",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/890878#sala"
+         }
+        ],
+        "2027-01-03": [
+         {
+          "t": "12:45",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/890879#sala"
+         }
+        ],
+        "2027-01-04": [
+         {
+          "t": "12:45",
+          "hall": "Astoria",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/890880#sala"
+         }
+        ],
+        "2027-01-05": [
+         {
+          "t": "10:00",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/890265#sala"
+         }
+        ],
+        "2027-01-06": [
+         {
+          "t": "10:00",
+          "hall": "Rubino",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/il-fuoco-che-ti-porti-dentro_2026-89fe629b-f90f-486a-a9f6-2c0cea8d3b0c/890266#sala"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
      "id": "elsinore",
      "title": "Elsinore",
      "orig": null,
@@ -2777,6 +2598,51 @@ window.DATA = {
           "t": "21:15",
           "hall": "Excelsior",
           "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-elsinore_2026/888006#sala"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "la-gradiva",
+     "title": "La Gradiva",
+     "orig": null,
+     "dir": "Marine Atlan",
+     "cast": "Colas Quignard, Antonia Buresi, Mitia Capellier Audat",
+     "meta": "Francia · 2026 · 145′ · Dramma",
+     "genre": null,
+     "url": "https://www.spaziocinema.info/film/v-o-sott-ita-la-gradiva-1",
+     "poster": "https://cdn.18tickets.net/ccb/uploads/film/playbill/128715/0f09dad0-5926-4964-be5e-5f30717f86db.jpg",
+     "plot": "La gradiva, una coproduzione italo-francese con un cast di giovanissimi d'oltralpe, è la storia di un gruppo di adolescenti sulle soglie della vita adulta, vicini alla…",
+     "age": "+6",
+     "slots": [
+      {
+       "lang": {
+        "cat": "vo",
+        "audio": "V.O. francese",
+        "sub": "sott. ITA"
+       },
+       "shows": {
+        "2027-01-02": [
+         {
+          "t": "12:20",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-la-gradiva_2026-2973e5c9-781b-48e6-8496-24c5560ef039/890902#sala"
+         }
+        ],
+        "2027-01-03": [
+         {
+          "t": "12:20",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-la-gradiva_2026-2973e5c9-781b-48e6-8496-24c5560ef039/890903#sala"
+         }
+        ],
+        "2027-01-04": [
+         {
+          "t": "12:20",
+          "hall": "Abanella",
+          "link": "https://anteo.spaziocinema.18tickets.it/film/v-o-sott-ita-la-gradiva_2026-2973e5c9-781b-48e6-8496-24c5560ef039/890904#sala"
          }
         ]
        }
@@ -2929,10 +2795,6 @@ window.DATA = {
         "audio": "In italiano"
        },
        "shows": {
-        "2026-12-31": [
-         "15:00",
-         "18:00"
-        ],
         "2027-01-01": [
          "15:00",
          "18:00"
@@ -2955,9 +2817,6 @@ window.DATA = {
         "sub": "sott. ITA"
        },
        "shows": {
-        "2026-12-31": [
-         "21:00"
-        ],
         "2027-01-01": [
          "21:00"
         ],
@@ -2988,12 +2847,6 @@ window.DATA = {
         "audio": "In italiano"
        },
        "shows": {
-        "2026-12-31": [
-         "15:00",
-         "17:05",
-         "19:10",
-         "21:40"
-        ],
         "2027-01-01": [
          "15:00",
          "17:05",
@@ -3033,10 +2886,6 @@ window.DATA = {
         "audio": "In italiano"
        },
        "shows": {
-        "2026-12-31": [
-         "14:30",
-         "16:40"
-        ],
         "2027-01-01": [
          "14:30",
          "16:40"
@@ -3058,16 +2907,7 @@ window.DATA = {
         "audio": "V.O. inglese"
        },
        "shows": {
-        "2026-12-31": [
-         "21:30"
-        ],
         "2027-01-01": [
-         "21:30"
-        ],
-        "2027-01-02": [
-         "21:30"
-        ],
-        "2027-01-03": [
          "21:30"
         ]
        },
@@ -3091,10 +2931,6 @@ window.DATA = {
         "audio": "In italiano"
        },
        "shows": {
-        "2026-12-31": [
-         "14:40",
-         "17:00"
-        ],
         "2027-01-01": [
          "14:40",
          "17:00"
@@ -3128,12 +2964,6 @@ window.DATA = {
         "audio": "In italiano"
        },
        "shows": {
-        "2026-12-31": [
-         "14:30",
-         "17:10",
-         "19:00",
-         "21:35"
-        ],
         "2027-01-01": [
          "14:30",
          "17:10",
@@ -3143,14 +2973,12 @@ window.DATA = {
         "2027-01-02": [
          "14:30",
          "17:10",
-         "19:00",
-         "21:35"
+         "19:00"
         ],
         "2027-01-03": [
          "14:30",
          "17:10",
-         "19:00",
-         "21:35"
+         "19:00"
         ]
        },
        "anteprima": null
@@ -3173,9 +3001,6 @@ window.DATA = {
         "audio": "In italiano (doppiato)"
        },
        "shows": {
-        "2026-12-31": [
-         "19:10"
-        ],
         "2027-01-01": [
          "19:10"
         ],
@@ -3195,16 +3020,7 @@ window.DATA = {
         "sub": "sott. ITA"
        },
        "shows": {
-        "2026-12-31": [
-         "21:35"
-        ],
         "2027-01-01": [
-         "21:35"
-        ],
-        "2027-01-02": [
-         "21:35"
-        ],
-        "2027-01-03": [
          "21:35"
         ]
        },
@@ -3228,11 +3044,6 @@ window.DATA = {
         "audio": "In italiano"
        },
        "shows": {
-        "2026-12-31": [
-         "14:45",
-         "17:00",
-         "21:40"
-        ],
         "2027-01-01": [
          "14:45",
          "17:00"
@@ -3267,12 +3078,6 @@ window.DATA = {
        },
        "shows": {
         "2027-01-01": [
-         "21:35"
-        ],
-        "2027-01-02": [
-         "21:35"
-        ],
-        "2027-01-03": [
          "21:35"
         ]
        },
